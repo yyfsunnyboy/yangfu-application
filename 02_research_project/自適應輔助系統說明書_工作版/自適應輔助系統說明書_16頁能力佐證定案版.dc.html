@@ -9,18 +9,20 @@
 <x-dc>
 <helmet>
 <link rel="stylesheet" href="_ds/broadsheet-676a2a4f-bbfb-4b53-b6e2-c39631e4a29f/styles.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;display=swap">
 <script src="_ds/broadsheet-676a2a4f-bbfb-4b53-b6e2-c39631e4a29f/_ds_bundle.js"></script>
 <script src="./doc-page.js"></script>
 <style>
+@font-face{font-family:"Noto Sans TC Local";src:local("Noto Sans TC");font-weight:100 900;font-style:normal}
 body{margin:0;background:var(--color-bg);color:var(--color-text);-webkit-print-color-adjust:exact;print-color-adjust:exact}
 doc-page:not(:defined){visibility:hidden}
-doc-page .page{font-family:"Noto Sans TC","Source Serif 4",sans-serif !important;color:var(--color-text);background:#ffffff !important;overflow:hidden}
+doc-page .page{font-family:"Noto Sans TC Local","Noto Sans TC","Microsoft JhengHei",sans-serif !important;color:var(--color-text);background:#ffffff !important;overflow:hidden}
 doc-page .page[data-back]{background:#1c3253 !important;color:#ffffff !important}
 doc-page .page .cmyk-num{--cmyk-num-ground:#ffffff;background:#ffffff}
 doc-page .page .cmyk-num .paper{color:#ffffff;text-shadow:0.036em 0.025em 0 #fff,-0.031em -0.023em 0 #fff}
-doc-page .page h1{font-family:"Source Serif 4","Noto Serif TC",serif !important}
-doc-page .page[data-cover]{font-family:"Source Serif 4","Noto Serif TC",serif !important}
+doc-page .page h1,doc-page .page h2,doc-page .page h3,doc-page .page h4{font-family:"Noto Sans TC Local","Noto Sans TC","Microsoft JhengHei",sans-serif !important}
+doc-page .page h1{color:#1f3b4d}
+doc-page .page[data-cover]{font-family:"Noto Sans TC Local","Noto Sans TC","Microsoft JhengHei",sans-serif !important}
 code{font-family:ui-monospace,Consolas,monospace;font-size:0.88em;color:var(--color-text)}
 a{color:var(--color-accent-700)}a:hover{color:var(--color-accent-800)}
 </style>
@@ -33,7 +35,7 @@ a{color:var(--color-accent-700)}a:hover{color:var(--color-accent-800)}
     <div style="font-size:13pt;letter-spacing:0.25em;color:#3d4a52;padding-bottom:4mm;border-bottom:0.8pt solid #c9d0d4">大學特殊選才｜個人專題作品集</div>
     <div style="flex:1;display:grid;grid-template-columns:minmax(0,1fr) 78mm;align-items:center;gap:8mm">
       <div>
-        <div style="font-family:'Noto Sans TC',sans-serif;font-size:46pt;line-height:1.2;font-weight:700;color:#1f3b4d;letter-spacing:0.03em;margin-bottom:3mm">自適應輔助學習系統</div>
+        <div style="font-family:'Noto Sans TC Local','Noto Sans TC',sans-serif;font-size:46pt;line-height:1.2;font-weight:700;color:#1f3b4d;letter-spacing:0.03em;margin-bottom:3mm">自適應輔助學習系統</div>
         <div style="font-size:26pt;line-height:1.35;font-weight:400;color:#43695a;letter-spacing:0.06em;margin-bottom:9mm">從教育構想到工程實作</div>
         <div style="font-size:13pt;letter-spacing:0.4em;color:#3d4a52">觀察・思考・設計・實踐・成長</div>
       </div>
@@ -67,20 +69,20 @@ a{color:var(--color-accent-700)}a:hover{color:var(--color-accent-800)}
           <div style="font-size:10.5pt;font-weight:700;color:#ffffff;background:#1f3b4d;padding:0.75mm 3mm;border-radius:1.2mm;margin-bottom:1mm;display:flex;justify-content:space-between;align-items:baseline"><span>一、我的想法</span><span style="font-size:8.6pt;font-weight:400;opacity:0.88">如何觀察與思考</span></div>
           <div style="display:grid;grid-template-columns:1fr 16mm;row-gap:0.5mm;padding:0 2mm;font-size:9.9pt;line-height:1.32;color:#27343d">
             <span>開發起點與教育理念</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700">03</span>
-            <span>降低 AI 提問門檻，引導主動思考</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700">04</span>
+            <span>降低 AI 使用門檻</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700">04</span>
             <span>依卡點安排前置技能補救</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700">05</span>
-            <span>從系統走向可擴充平台</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700">06</span>
-            <span>為什麼不讓 AI 直接出題</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700">07</span>
+            <span>可持續擴充的學習平台</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700">06</span>
+            <span>AI 使用策略與營運成本</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700">07</span>
           </div>
         </div>
         <div>
           <div style="font-size:10.5pt;font-weight:700;color:#ffffff;background:#1f3b4d;padding:0.75mm 3mm;border-radius:1.2mm;margin-bottom:1mm;display:flex;justify-content:space-between;align-items:baseline"><span>二、我的能力</span><span style="font-size:8.6pt;font-weight:400;opacity:0.88">如何實踐、重構與落地</span></div>
           <div style="display:grid;grid-template-columns:1fr 16mm;row-gap:0.5mm;padding:0 2mm;font-size:9.9pt;line-height:1.32;color:#27343d">
-            <span>貼近數學直覺的作答與手寫診斷</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700">08</span>
-            <span>真實課堂落地與學習診斷</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700">09</span>
-            <span>從卡關到工具化：教材匯入三代演進</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700;white-space:nowrap">10–11</span>
-            <span>從失敗到西堤套餐：出題引擎三代演進</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700;white-space:nowrap">12–13</span>
-            <span>上線後的考驗：真實回饋與持續修正</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700">14</span>
+            <span>數學作答與手寫診斷</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700">08</span>
+            <span>教師端學習診斷</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700">09</span>
+            <span>教材匯入三代演進</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700;white-space:nowrap">10–11</span>
+            <span>GenCode 架構演進與設計靈感</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700;white-space:nowrap">12–13</span>
+            <span>上線後的回饋與持續修正</span><span style="text-align:right;font-variant-numeric:tabular-nums;color:#43695a;font-weight:700">14</span>
           </div>
         </div>
         <div>
@@ -102,11 +104,11 @@ a{color:var(--color-accent-700)}a:hover{color:var(--color-accent-800)}
     </div>
     <div style="display:flex;flex-direction:column;min-height:0">
       <div style="font-size:11.5pt;font-weight:700;color:#1f3b4d;margin-bottom:2mm">系統實機總覽</div>
-      <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:4.5mm;min-height:0">
-        <div style="display:flex;flex-direction:column;gap:1.8mm;min-height:0"><div style="flex:1;min-height:0;border:1pt solid #cfd8dd;border-radius:1.5mm;padding:1.2mm;background:#ffffff;display:flex;align-items:center;justify-content:center;overflow:hidden"><img src="images/p02_thumb_1_student_4k.png" alt="學生端｜動態出題與 AI 助教" style="width:100%;height:100%;object-fit:contain;display:block"></div><div style="font-size:10.5pt;font-weight:700;color:#1f3b4d;text-align:center;line-height:1.3">學生端｜動態出題與 AI 助教</div></div>
-        <div style="display:flex;flex-direction:column;gap:1.8mm;min-height:0"><div style="flex:1;min-height:0;border:1pt solid #cfd8dd;border-radius:1.5mm;padding:1.2mm;background:#ffffff;display:flex;align-items:center;justify-content:center;overflow:hidden"><img src="images/p02_thumb_2_teacher_4k.png" alt="教師端｜班級學習分析" style="width:100%;height:100%;object-fit:contain;display:block"></div><div style="font-size:10.5pt;font-weight:700;color:#1f3b4d;text-align:center;line-height:1.3">教師端｜班級學習分析</div></div>
-        <div style="display:flex;flex-direction:column;gap:1.8mm;min-height:0"><div style="flex:1;min-height:0;border:1pt solid #cfd8dd;border-radius:1.5mm;padding:1.2mm;background:#ffffff;display:flex;align-items:center;justify-content:center;overflow:hidden"><img src="images/p02_thumb_3_importer_4k.png" alt="教材匯入｜雙來源架構" style="width:100%;height:100%;object-fit:contain;display:block"></div><div style="font-size:10.5pt;font-weight:700;color:#1f3b4d;text-align:center;line-height:1.3">教材匯入｜雙來源架構</div></div>
-        <div style="display:flex;flex-direction:column;gap:1.8mm;min-height:0"><div style="flex:1;min-height:0;border:1pt solid #cfd8dd;border-radius:1.5mm;padding:1.2mm;background:#ffffff;display:flex;align-items:center;justify-content:center;overflow:hidden"><img src="images/p02_thumb_4_gencode_4k.png" alt="出題引擎｜GenCode V3" style="width:100%;height:100%;object-fit:contain;display:block"></div><div style="font-size:10.5pt;font-weight:700;color:#1f3b4d;text-align:center;line-height:1.3">出題引擎｜GenCode V3</div></div>
+      <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;align-content:space-between;column-gap:4.5mm;min-height:0">
+        <div style="display:flex;flex-direction:column;gap:1.8mm"><div style="height:50.5mm;border:1pt solid #cfd8dd;border-radius:1.5mm;padding:0;background:#ffffff;overflow:hidden"><img src="images/p02_thumb_1_student_4k.png" alt="學生端｜動態出題與 AI 助教" style="width:100%;height:100%;object-fit:cover;object-position:left top;display:block"></div><div style="font-size:10.5pt;font-weight:700;color:#1f3b4d;text-align:center;line-height:1.3">學生端｜動態出題與 AI 助教</div></div>
+        <div style="display:flex;flex-direction:column;gap:1.8mm"><div style="height:50.5mm;border:1pt solid #cfd8dd;border-radius:1.5mm;padding:0;background:#ffffff;overflow:hidden"><img src="images/p09_1_class_4k.png" alt="教師端｜班級學習分析" style="width:100%;height:100%;object-fit:cover;object-position:left top;display:block"></div><div style="font-size:10.5pt;font-weight:700;color:#1f3b4d;text-align:center;line-height:1.3">教師端｜班級學習分析</div></div>
+        <div style="display:flex;flex-direction:column;gap:1.8mm"><div style="height:50.5mm;border:1pt solid #cfd8dd;border-radius:1.5mm;padding:0;background:#ffffff;overflow:hidden"><img src="images/p11_import_v3_4k_tight.png" alt="教材匯入｜雙來源架構" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div><div style="font-size:10.5pt;font-weight:700;color:#1f3b4d;text-align:center;line-height:1.3">教材匯入｜雙來源架構</div></div>
+        <div style="display:flex;flex-direction:column;gap:1.8mm"><div style="height:50.5mm;border:1pt solid #cfd8dd;border-radius:1.5mm;padding:0;background:#ffffff;overflow:hidden"><img src="images/p02_thumb_4_gencode_4k.png" alt="出題引擎｜GenCode V3" style="width:100%;height:100%;object-fit:cover;object-position:left top;display:block"></div><div style="font-size:10.5pt;font-weight:700;color:#1f3b4d;text-align:center;line-height:1.3">出題引擎｜GenCode V3</div></div>
       </div>
     </div>
   </div>
@@ -115,7 +117,7 @@ a{color:var(--color-accent-700)}a:hover{color:var(--color-accent-800)}
 
 <section class="page" data-screen-label="03 開發起點" style="padding:11mm 15mm 8mm;display:flex;flex-direction:column">
   <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:3mm"><span style="font-weight:700;color:var(--color-accent-700)">一、我的想法｜開發起點與教育理念</span><span style="color:var(--color-neutral-800)">觀察 → 問題分析 → 教育構想</span></div>
-  <h1 style="font-size:24pt;line-height:1.25;font-weight:700;margin:0 0 1.2mm">從因材網的觀察，到真實課堂的需求</h1>
+  <h1 style="font-size:23pt;line-height:1.22;font-weight:700;color:#1f3b4d;margin:0 0 1.2mm">觀察因材網，了解課堂需求</h1>
   <p style="font-size:12pt;color:var(--color-neutral-800);margin:0 0 3.5mm">先發現問題，再思考如何解決問題</p>
   <p style="font-size:12.5pt;line-height:1.58;margin:0 0 4mm;text-wrap:pretty">我從觀察教育部因材網的數位學習架構開始，並與在花蓮高商任教的父親討論實際教學需求。在這個過程中，我發現了四個值得解決的問題，並逐步形成自己的教育構想與系統設計方向。</p>
 
@@ -174,7 +176,7 @@ a{color:var(--color-accent-700)}a:hover{color:var(--color-accent-800)}
 
 <section class="page" data-screen-label="04 降低 AI 門檻" style="padding:11mm 15mm 8mm;display:flex;flex-direction:column">
   <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:2.5mm"><span style="font-weight:700;color:var(--color-accent-700)">一、我的想法｜教育構想（一）：降低 AI 使用門檻</span><span style="color:var(--color-neutral-800)">觀察 → 聯想 → 執行｜動態三提示</span></div>
-  <h1 style="font-size:23pt;line-height:1.22;font-weight:700;color:#1f3b4d;margin:0 0 1mm">降低 AI 使用門檻：從不會提問到主動思考</h1>
+  <h1 style="font-size:23pt;line-height:1.22;font-weight:700;color:#1f3b4d;margin:0 0 1mm">降低 AI 使用門檻</h1>
   <p style="font-size:11.5pt;color:#4f5d66;margin:0 0 2.5mm">重點不是展示 AI 多會解題，而是幫不擅長提問的學生跨出思考第一步。</p>
   <div style="background:#f3f7f5;border-left:3pt solid #43695a;border-radius:1mm;padding:2mm 3.8mm;font-size:11.5pt;font-weight:500;color:#1f3b4d;margin-bottom:4mm">很多學生不是不想學，而是不知道怎麼向 AI 開口。因此，我讓系統先主動提供可點選的思考方向。</div>
 
@@ -300,7 +302,7 @@ a{color:var(--color-accent-700)}a:hover{color:var(--color-accent-800)}
 
 <section class="page" data-screen-label="06 平台化思考" style="padding:10.5mm 15mm 7.5mm;display:flex;flex-direction:column">
   <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:2.5mm"><span style="font-weight:700;color:var(--color-accent-700)">一、我的想法｜長期架構規劃</span><span style="color:var(--color-neutral-800)">可擴充教材 × 可替換模組 × 可重用核心</span></div>
-  <h1 style="font-size:23pt;line-height:1.22;font-weight:700;color:#1f3b4d;margin:0 0 1.2mm">從數學學習系統走向可持續擴充的學習平台</h1>
+  <h1 style="font-size:23pt;line-height:1.22;font-weight:700;color:#1f3b4d;margin:0 0 1.2mm">我要做的是平台，而不只是一套系統</h1>
   <p style="font-size:11.8pt;color:#4f5d66;margin:0 0 4.5mm">教材可以擴充、學科模組可以替換、核心平台持續重用。</p>
 
   <div style="flex:1;display:grid;grid-template-columns:minmax(0,1.52fr) minmax(0,1fr);gap:9mm;min-height:0;align-items:stretch">
@@ -417,7 +419,7 @@ a{color:var(--color-accent-700)}a:hover{color:var(--color-accent-800)}
         <p style="font-size:11.6pt;line-height:1.68;margin:0;color:#2c3942;text-wrap:pretty">高中學生的學習卡點，可能來自國中尚未掌握的基礎觀念。我希望建立更完整的跨年級前置技能關聯，讓補救教學不受年級限制。</p>
       </div>
       <div style="background:#f6f8f9;border:0.8pt solid #d8e1e6;border-left:3pt solid #1f3b4d;border-radius:1.5mm;padding:3.8mm 4.5mm">
-        <div style="font-size:13pt;font-weight:700;color:#1f3b4d;margin-bottom:1.8mm">我要做的是平台，而不只是一套系統</div>
+        <div style="font-size:13pt;font-weight:700;color:#1f3b4d;margin-bottom:1.8mm">未來如何擴充至不同學科？</div>
         <p style="font-size:11.6pt;line-height:1.68;margin:0;color:#2c3942;text-wrap:pretty">未來，我希望透過新增或替換部分學科模組，將平台延伸至物理、化學、英文等不同學科，讓現在投入的開發成果能夠持續重用，而不是每次從頭開始。</p>
       </div>
     </div>
@@ -428,7 +430,7 @@ a{color:var(--color-accent-700)}a:hover{color:var(--color-accent-800)}
 
 <section class="page" data-screen-label="07 分層架構" style="padding:9.5mm 15mm 7mm;display:flex;flex-direction:column">
   <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:1.8mm"><span style="font-weight:700;color:var(--color-accent-700)">一、我的想法｜工程設計取捨</span><span style="color:var(--color-neutral-800)">程式精確運算 × AI 模型分流</span></div>
-  <h1 style="font-size:22.5pt;line-height:1.2;font-weight:700;color:#1f3b4d;margin:0 0 0.8mm">如何善用 AI，兼顧正確性與營運成本？</h1>
+  <h1 style="font-size:23pt;line-height:1.2;font-weight:700;color:#1f3b4d;margin:0 0 0.8mm">如何善用 AI，兼顧正確性與營運成本？</h1>
   <p style="font-size:11.2pt;color:#4f5d66;margin:0 0 3mm">讓程式負責精確運算，並依任務需求選擇合適的 AI 模型。</p>
 
   <!-- 上方：策略一｜減少不必要的 AI 呼叫（約 65%） -->
@@ -542,165 +544,187 @@ a{color:var(--color-accent-700)}a:hover{color:var(--color-accent-800)}
 
   <!-- 下方：策略二｜降低對雲端 AI 的依賴，讓學校能長期使用 -->
   <div style="flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0">
-    <div style="font-size:10.8pt;font-weight:700;color:#2f5244;margin-bottom:1.5mm">策略二｜降低對雲端 AI 的依賴，讓學校能長期使用</div>
-    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4.5mm;margin-bottom:1.8mm">
+    <div style="font-size:11.4pt;font-weight:700;color:#2f5244;margin-bottom:2mm">策略二｜降低對雲端 AI 的依賴，讓學校能長期使用</div>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4.5mm;margin-bottom:2.6mm">
       <!-- Cloud AI -->
-      <div style="background:#ffffff;border:1pt solid #cfd8dd;border-top:2.5pt solid #1f3b4d;border-radius:1.5mm;padding:2mm 3.2mm;display:flex;flex-direction:column;justify-content:center">
-        <div style="display:flex;align-items:center;gap:2.2mm;margin-bottom:0.8mm">
-          <svg viewBox="0 0 24 24" style="width:5.2mm;height:5.2mm;flex:none" fill="none" stroke="#1f3b4d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+      <div style="background:#ffffff;border:1pt solid #cfd8dd;border-top:2.5pt solid #1f3b4d;border-radius:1.5mm;padding:2.6mm 3.4mm;display:flex;flex-direction:column;justify-content:center">
+        <div style="display:flex;align-items:center;gap:2.2mm;margin-bottom:1.1mm">
+          <svg viewBox="0 0 24 24" style="width:5.4mm;height:5.4mm;flex:none" fill="none" stroke="#1f3b4d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
           <div>
-            <span style="font-size:10.8pt;font-weight:700;color:#1f3b4d">Cloud AI</span>
-            <span style="font-size:9.3pt;color:#4f5d66;margin-left:1.2mm">｜雲端模式</span>
+            <span style="font-size:11.4pt;font-weight:700;color:#1f3b4d">Cloud AI</span>
+            <span style="font-size:9.8pt;color:#4f5d66;margin-left:1.2mm">｜雲端模式</span>
           </div>
         </div>
-        <div style="font-size:9.4pt;line-height:1.42;color:#2c3942;text-wrap:pretty">依需求使用能力較強的雲端模型，兼顧複雜任務的處理品質。</div>
+        <div style="font-size:10.3pt;line-height:1.48;color:#2c3942;text-wrap:pretty">依需求使用能力較強的雲端模型，兼顧複雜任務的處理品質。</div>
       </div>
       <!-- Edge AI（強調：長期發展目標） -->
-      <div style="background:#f3f8f5;border:1.2pt solid #43695a;border-top:2.8pt solid #43695a;border-radius:1.5mm;padding:2mm 3.2mm;display:flex;flex-direction:column;justify-content:center">
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:1.5mm;margin-bottom:0.8mm">
+      <div style="background:#f3f8f5;border:1.2pt solid #43695a;border-top:2.8pt solid #43695a;border-radius:1.5mm;padding:2.6mm 3.4mm;display:flex;flex-direction:column;justify-content:center">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:1.5mm;margin-bottom:1.1mm">
           <div style="display:flex;align-items:center;gap:2.2mm">
-            <svg viewBox="0 0 24 24" style="width:5.2mm;height:5.2mm;flex:none" fill="none" stroke="#43695a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="2" x2="9" y2="6"/><line x1="15" y1="2" x2="15" y2="6"/><line x1="9" y1="18" x2="9" y2="22"/><line x1="15" y1="18" x2="15" y2="22"/><line x1="2" y1="9" x2="6" y2="9"/><line x1="2" y1="15" x2="6" y2="15"/><line x1="18" y1="9" x2="22" y2="9"/><line x1="18" y1="15" x2="22" y2="15"/></svg>
+            <svg viewBox="0 0 24 24" style="width:5.4mm;height:5.4mm;flex:none" fill="none" stroke="#43695a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="2" x2="9" y2="6"/><line x1="15" y1="2" x2="15" y2="6"/><line x1="9" y1="18" x2="9" y2="22"/><line x1="15" y1="18" x2="15" y2="22"/><line x1="2" y1="9" x2="6" y2="9"/><line x1="2" y1="15" x2="6" y2="15"/><line x1="18" y1="9" x2="22" y2="9"/><line x1="18" y1="15" x2="22" y2="15"/></svg>
             <div>
-              <span style="font-size:10.8pt;font-weight:700;color:#2f5244">Edge AI</span>
-              <span style="font-size:9.3pt;color:#43695a;margin-left:1.2mm">｜本地模式</span>
+              <span style="font-size:11.4pt;font-weight:700;color:#2f5244">Edge AI</span>
+              <span style="font-size:9.8pt;color:#43695a;margin-left:1.2mm">｜本地模式</span>
             </div>
           </div>
-          <span style="font-size:7.8pt;font-weight:700;color:#ffffff;background:#43695a;padding:0.4mm 1.8mm;border-radius:0.8mm;white-space:nowrap">長期發展目標</span>
+          <span style="font-size:8pt;font-weight:700;color:#ffffff;background:#43695a;padding:0.45mm 1.8mm;border-radius:0.8mm;white-space:nowrap">長期發展目標</span>
         </div>
-        <div style="font-size:9.4pt;line-height:1.42;color:#27343d;text-wrap:pretty">利用本地硬體執行 AI，降低對付費 API 的依賴。</div>
+        <div style="font-size:10.3pt;line-height:1.48;color:#27343d;text-wrap:pretty">利用本地硬體執行 AI，降低對付費 API 的依賴。</div>
       </div>
       <!-- Hybrid AI -->
-      <div style="background:#ffffff;border:1pt solid #cfd8dd;border-top:2.5pt solid #1f3b4d;border-radius:1.5mm;padding:2mm 3.2mm;display:flex;flex-direction:column;justify-content:center">
-        <div style="display:flex;align-items:center;gap:2.2mm;margin-bottom:0.8mm">
-          <svg viewBox="0 0 24 24" style="width:5.2mm;height:5.2mm;flex:none" fill="none" stroke="#1f3b4d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2"/></svg>
+      <div style="background:#ffffff;border:1pt solid #cfd8dd;border-top:2.5pt solid #1f3b4d;border-radius:1.5mm;padding:2.6mm 3.4mm;display:flex;flex-direction:column;justify-content:center">
+        <div style="display:flex;align-items:center;gap:2.2mm;margin-bottom:1.1mm">
+          <svg viewBox="0 0 24 24" style="width:5.4mm;height:5.4mm;flex:none" fill="none" stroke="#1f3b4d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2"/></svg>
           <div>
-            <span style="font-size:10.8pt;font-weight:700;color:#1f3b4d">Hybrid AI</span>
-            <span style="font-size:9.3pt;color:#4f5d66;margin-left:1.2mm">｜混合模式</span>
+            <span style="font-size:11.4pt;font-weight:700;color:#1f3b4d">Hybrid AI</span>
+            <span style="font-size:9.8pt;color:#4f5d66;margin-left:1.2mm">｜混合模式</span>
           </div>
         </div>
-        <div style="font-size:9.4pt;line-height:1.42;color:#2c3942;text-wrap:pretty">依任務需求安排雲端與本地模型分工，兼顧品質與成本。</div>
+        <div style="font-size:10.3pt;line-height:1.48;color:#2c3942;text-wrap:pretty">依任務需求安排雲端與本地模型分工，兼顧品質與成本。</div>
       </div>
     </div>
-    <p style="font-size:9.3pt;line-height:1.48;color:#3d4a52;margin:0;text-wrap:pretty">爸爸提醒我，學校很難每個月編列預算支付 AI 的 Token 費用。因此，我在規劃系統時便將降低雲端依賴納入考量，設計三種可切換的 AI 運作模式，並以未來所有 AI 功能皆能透過本地模型運行為目標，讓學校不必依賴持續付費的雲端 AI 服務，也能長期使用這套平台。</p>
+    <p style="font-size:10.5pt;line-height:1.56;color:#2c3942;margin:0;text-wrap:pretty">爸爸提醒我，學校很難每個月編列預算支付 AI 的 Token 費用。因此，我在規劃系統時便將降低雲端依賴納入考量，設計三種可切換的 AI 運作模式，並以未來所有 AI 功能皆能透過本地模型運行為目標，讓學校不必依賴持續付費的雲端 AI 服務，也能長期使用這套平台。</p>
   </div>
 
-  <!-- 頁尾核心句 -->
-  <div style="margin-top:2mm;background:#f3f7f5;border-left:3pt solid #43695a;border-radius:1mm;padding:1.6mm 4mm;font-size:10.8pt;font-weight:700;color:#1f3b4d;text-align:center">不必要的 AI 呼叫就省下來，必要的 AI 任務則逐步走向本地運算。</div>
-
-  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:2mm;margin-top:1.5mm"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 07</span></div>
+  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:1.8mm;margin-top:auto"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 07</span></div>
 </section>
 
-<section class="page" data-screen-label="08 學生端實作" style="padding:9.5mm 14mm 7mm;display:flex;flex-direction:column">
-  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:1.8mm"><span style="font-weight:700;color:var(--color-accent-700)">二、我的能力｜作答與判分設計</span><span style="color:var(--color-neutral-800)">數學等價判分 × 手寫步驟診斷 × 多元數學題型</span></div>
-  <h1 style="font-size:22pt;line-height:1.2;font-weight:700;color:#1f3b4d;margin:0 0 1mm">讓學生用數學的方式作答，而不是配合電腦作答</h1>
-  <p style="font-size:11.2pt;color:#4f5d66;margin:0 0 3.2mm">從數學等價判分、手寫算式，到作圖與解題過程診斷。</p>
+<section class="page" data-screen-label="08 學生端實作" style="padding:9.2mm 14mm 6.8mm;display:flex;flex-direction:column">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:1.5mm"><span style="font-weight:700;color:var(--color-accent-700)">二、我的能力｜作答與判分設計</span><span style="color:var(--color-neutral-800)">數學等價判分 × 手寫步驟診斷 × 多元數學題型</span></div>
+  <h1 style="font-size:21.5pt;line-height:1.18;font-weight:700;color:#1f3b4d;margin:0 0 1.2mm">讓學生用數學的方式作答，而不是配合電腦作答</h1>
+  <p style="font-size:9.85pt;line-height:1.4;color:#3d4d57;margin:0 0 2.6mm">我希望學生專注於數學思考，而不是花時間學習如何在電腦上輸入數學符號；因此我設計了數學等價判分、電子計算紙與 AI 手寫檢查，讓數位學習更貼近紙筆解題。</p>
 
   <!-- 上半部：① 數學等價判分（左）＋ ② 手寫算式與 AI 步驟診斷（右，主視覺證據） -->
-  <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.15fr);gap:4.5mm;margin-bottom:3mm;align-items:stretch">
+  <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.15fr);gap:4.2mm;margin-bottom:2.8mm;align-items:stretch">
     <!-- ① 用數學判分，而非文字比對 -->
-    <div style="border:1pt solid #cfd8dd;border-top:2.6pt solid #1f3b4d;border-radius:1.5mm;background:#f7fafb;padding:2.6mm 3.2mm;display:flex;flex-direction:column;justify-content:space-between">
+    <div style="border:1pt solid #cfd8dd;border-top:2.6pt solid #1f3b4d;border-radius:1.5mm;background:#f7fafb;padding:2.3mm 3mm;display:flex;flex-direction:column;justify-content:space-between">
       <div>
-        <div style="font-size:11pt;font-weight:700;color:#1f3b4d;margin-bottom:1.5mm">① 用數學判分，而非文字比對</div>
-        <div style="background:#ffffff;border:0.8pt solid #dce4e8;border-radius:1.2mm;padding:1.8mm 2.4mm;margin-bottom:1.8mm">
-          <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:0.6pt solid #e8eef1;padding-bottom:1.2mm;margin-bottom:1.4mm">
-            <span style="font-size:9pt;color:#5b6972">標準答案（示意）</span>
-            <span style="font-size:11pt;font-weight:700;color:#1f3b4d">√3 / 2</span>
+        <div style="font-size:10.8pt;font-weight:700;color:#1f3b4d;margin-bottom:1.3mm">① 用數學判分，而非文字比對</div>
+        <div style="background:#ffffff;border:0.8pt solid #dce4e8;border-radius:1.2mm;padding:1.5mm 2.2mm;margin-bottom:1.4mm">
+          <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:0.6pt solid #e8eef1;padding-bottom:1mm;margin-bottom:1.1mm">
+            <span style="font-size:8.6pt;color:#5b6972">標準答案（示意）</span>
+            <span style="font-family:'Cambria Math','Times New Roman',Georgia,serif;display:inline-flex;flex-direction:column;align-items:center;line-height:1.0;font-size:9.6pt;font-weight:700;color:#1f3b4d"><span style="border-bottom:0.9pt solid #1f3b4d;padding:0 0.8mm">&radic;3</span><span>2</span></span>
           </div>
-          <div style="display:flex;flex-direction:column;gap:1mm;font-size:9.6pt">
-            <div style="display:flex;justify-content:space-between;align-items:center;background:#f5f9f7;border-radius:0.8mm;padding:0.7mm 2mm"><span style="font-weight:600;color:#1f3b4d">√3 / 2</span><span style="font-weight:700;color:#2f684e">✓ 正確</span></div>
-            <div style="display:flex;justify-content:space-between;align-items:center;background:#f5f9f7;border-radius:0.8mm;padding:0.7mm 2mm"><span style="font-weight:600;color:#1f3b4d">√12 / 4</span><span style="font-weight:700;color:#2f684e">✓ 正確</span></div>
-            <div style="display:flex;justify-content:space-between;align-items:center;background:#f5f9f7;border-radius:0.8mm;padding:0.7mm 2mm"><span style="font-weight:600;color:#1f3b4d">0.5 × √3</span><span style="font-weight:700;color:#2f684e">✓ 正確</span></div>
+          <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1mm;font-size:8.6pt">
+            <div style="display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:#f5f9f7;border-radius:0.8mm;padding:0.9mm 0.8mm;gap:0.6mm">
+              <span style="font-family:'Cambria Math','Times New Roman',Georgia,serif;display:inline-flex;flex-direction:column;align-items:center;line-height:1.0;font-size:9.2pt;font-weight:700;color:#1f3b4d"><span style="border-bottom:0.8pt solid #1f3b4d;padding:0 0.7mm">&radic;3</span><span>2</span></span>
+              <span style="font-size:7.8pt;font-weight:700;color:#2f684e">✓ 正確</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:#f5f9f7;border-radius:0.8mm;padding:0.9mm 0.8mm;gap:0.6mm">
+              <span style="font-family:'Cambria Math','Times New Roman',Georgia,serif;display:inline-flex;flex-direction:column;align-items:center;line-height:1.0;font-size:9.2pt;font-weight:700;color:#1f3b4d"><span style="border-bottom:0.8pt solid #1f3b4d;padding:0 0.7mm">&radic;12</span><span>4</span></span>
+              <span style="font-size:7.8pt;font-weight:700;color:#2f684e">✓ 正確</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:#f5f9f7;border-radius:0.8mm;padding:0.9mm 0.8mm;gap:0.6mm">
+              <span style="font-family:'Cambria Math','Times New Roman',Georgia,serif;display:inline-flex;align-items:center;height:100%;font-size:9.2pt;font-weight:700;color:#1f3b4d">0.5 &times; &radic;3</span>
+              <span style="font-size:7.8pt;font-weight:700;color:#2f684e">✓ 正確</span>
+            </div>
           </div>
         </div>
-        <div style="font-size:8.8pt;line-height:1.42;color:#3d4d57;margin-bottom:1.8mm">寫法不同但數學意義相同，系統透過數學等價運算核實，而非單純文字比對。</div>
+        <div style="font-size:8.6pt;line-height:1.38;color:#3d4d57;margin-bottom:1.4mm">寫法不同但數學意義相同，系統透過數學等價運算核實答案，而非單純比對文字。</div>
       </div>
       <div>
-        <div style="font-size:8.5pt;font-weight:700;color:#43695a;margin-bottom:0.8mm">實機驗證｜技高 B2 銳角三角函數等價判對</div>
-        <div style="border:0.8pt solid #cfd8dd;border-radius:1mm;background:#ffffff;height:25.5mm;padding:0.6mm;display:flex;align-items:center;justify-content:center;overflow:hidden">
+        <div style="font-size:8.3pt;font-weight:700;color:#43695a;margin-bottom:0.7mm">實機驗證｜技高 B2 銳角三角函數等價判對</div>
+        <div style="border:0.8pt solid #cfd8dd;border-radius:1mm;background:#ffffff;height:36mm;padding:0.5mm;display:flex;align-items:center;justify-content:center;overflow:hidden">
           <img src="images/p08_equiv_trig_crisp.png" alt="實機驗證：輸入等價根式與小數均判正確" style="width:100%;height:100%;object-fit:contain;display:block">
         </div>
       </div>
     </div>
 
     <!-- ② 手寫算式與 AI 步驟診斷 -->
-    <div style="border:1.1pt solid #43695a;border-top:2.6pt solid #43695a;border-radius:1.5mm;background:#ffffff;padding:2.6mm 3.2mm;display:flex;flex-direction:column;justify-content:space-between">
-      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.5mm">
-        <span style="font-size:11pt;font-weight:700;color:#1f3b4d">② 手寫算式與 AI 步驟診斷（實機測試）</span>
-        <span style="font-size:8.8pt;color:#4f5d66">不需背鍵盤語法，直接像紙筆一樣手寫解題</span>
+    <div style="border:1.1pt solid #43695a;border-top:2.6pt solid #43695a;border-radius:1.5mm;background:#ffffff;padding:2.3mm 3mm;display:flex;flex-direction:column;justify-content:space-between">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.2mm">
+        <span style="font-size:10.8pt;font-weight:700;color:#1f3b4d">② 手寫算式與 AI 步驟診斷（實機測試）</span>
+        <span style="font-size:8.6pt;color:#4f5d66">不需背鍵盤語法，直接像紙筆一樣手寫解題</span>
       </div>
-      <div style="display:grid;grid-template-columns:1.52fr 1fr;gap:2.5mm;align-items:stretch;margin-bottom:2mm">
-        <div style="border:0.8pt solid #cfd8dd;border-radius:1mm;background:#ffffff;height:55.5mm;padding:0.6mm;display:flex;align-items:center;justify-content:center;overflow:hidden">
+      <div style="display:grid;grid-template-columns:1.52fr 1fr;gap:2.4mm;align-items:stretch;margin-bottom:1.6mm">
+        <div style="border:0.8pt solid #cfd8dd;border-radius:1mm;background:#ffffff;height:54mm;padding:0.5mm;display:flex;align-items:center;justify-content:center;overflow:hidden">
           <img src="images/p08_hw_canvas_4k_trim.png" alt="電子計算紙手寫十字交乘法推導與即時批改" style="width:100%;height:100%;object-fit:contain;display:block">
         </div>
-        <div style="border:0.8pt solid #43695a;border-radius:1mm;background:#f7f6f2;height:55.5mm;padding:0.6mm;display:flex;align-items:center;justify-content:center;overflow:hidden">
+        <div style="border:0.8pt solid #43695a;border-radius:1mm;background:#f7f6f2;height:54mm;padding:0.5mm;display:flex;align-items:center;justify-content:center;overflow:hidden">
           <img src="images/p08_hw_ai_4k_trim.png" alt="AI助教辨識手寫步驟並指出交叉相乘符號相反" style="width:100%;height:100%;object-fit:contain;display:block">
         </div>
       </div>
-      <!-- 手寫 AI 檢查流程圖 -->
-      <div style="background:#f3f7f5;border:0.8pt solid #cadad2;border-radius:1.2mm;padding:1.6mm 2.8mm;display:flex;align-items:center;justify-content:space-between;gap:2mm;font-size:8.9pt">
-        <div style="display:flex;align-items:center;gap:1.2mm;white-space:nowrap">
-          <span style="background:#ffffff;border:0.7pt solid #b8c7ce;border-radius:0.8mm;padding:0.5mm 1.8mm;font-weight:700;color:#1f3b4d">原始題目</span>
-          <span style="color:#43695a;font-weight:700">＋</span>
-          <span style="background:#ffffff;border:0.7pt solid #b8c7ce;border-radius:0.8mm;padding:0.5mm 1.8mm;font-weight:700;color:#1f3b4d">標準答案</span>
-          <span style="color:#43695a;font-weight:700">＋</span>
-          <span style="background:#ffffff;border:0.7pt solid #b8c7ce;border-radius:0.8mm;padding:0.5mm 1.8mm;font-weight:700;color:#1f3b4d">手寫畫布</span>
+      <!-- 手寫 AI 檢查流程與設計思考 -->
+      <div style="background:#f3f7f5;border:0.8pt solid #cadad2;border-radius:1.2mm;padding:1.4mm 2.5mm;display:flex;flex-direction:column;gap:1.1mm">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:1.6mm;font-size:8.5pt">
+          <div style="display:flex;align-items:center;gap:1mm;white-space:nowrap">
+            <span style="background:#ffffff;border:0.7pt solid #b8c7ce;border-radius:0.8mm;padding:0.4mm 1.5mm;font-weight:700;color:#1f3b4d">原始題目</span>
+            <span style="color:#43695a;font-weight:700">＋</span>
+            <span style="background:#ffffff;border:0.7pt solid #b8c7ce;border-radius:0.8mm;padding:0.4mm 1.5mm;font-weight:700;color:#1f3b4d">標準答案</span>
+            <span style="color:#43695a;font-weight:700">＋</span>
+            <span style="background:#ffffff;border:0.7pt solid #b8c7ce;border-radius:0.8mm;padding:0.4mm 1.5mm;font-weight:700;color:#1f3b4d">學生手寫畫布</span>
+          </div>
+          <span style="color:#43695a;font-weight:700;font-size:10pt">→</span>
+          <span style="background:#1f3b4d;color:#ffffff;border-radius:0.8mm;padding:0.45mm 1.8mm;font-weight:700;white-space:nowrap">AI 手寫辨識與解題分析</span>
+          <span style="color:#43695a;font-weight:700;font-size:10pt">→</span>
+          <span style="color:#1f3b4d;font-weight:700;white-space:nowrap">檢查答案是否正確・找出錯誤步驟</span>
         </div>
-        <span style="color:#43695a;font-weight:700;font-size:10.5pt">→</span>
-        <span style="background:#1f3b4d;color:#ffffff;border-radius:0.8mm;padding:0.6mm 2.2mm;font-weight:700;white-space:nowrap">AI 視覺辨識與步驟分析</span>
-        <span style="color:#43695a;font-weight:700;font-size:10.5pt">→</span>
-        <span style="color:#2c3942;line-height:1.3">辨識算式・定位錯誤步驟<br><span style="font-size:8pt;color:#5b6972">算式與答案皆正確時，系統自動判定答對</span></span>
+        <div style="border-top:0.6pt dashed #c6d6ce;padding-top:0.9mm;font-size:8.1pt;line-height:1.36;color:#2f404a">
+          <strong style="color:#1f3b4d">設計思考：</strong>同時提供題目、標準答案與手寫畫布，讓 AI 理解解題背景。可解析的數學答案由程式核實，辨識信心不足時則保留待確認，降低誤判風險。
+        </div>
       </div>
     </div>
   </div>
 
   <!-- 下半部：③ 突破選擇題與文字輸入框的限制 -->
-  <div style="flex:1;border:1pt solid #c8d4da;border-top:2.6pt solid #1f3b4d;border-radius:1.6mm;background:#ffffff;padding:2.5mm 3.6mm 2.4mm;display:flex;flex-direction:column;justify-content:space-between">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:2mm">
-      <span style="font-size:11pt;font-weight:700;color:#1f3b4d">③ 突破選擇題與文字輸入框的限制</span>
-      <span style="font-size:8.8pt;color:#4f5d66">讓學生像使用紙筆一樣自然解題，而不必花時間學習如何輸入數學符號</span>
+  <div style="flex:1;border:1pt solid #c8d4da;border-top:2.6pt solid #1f3b4d;border-radius:1.6mm;background:#ffffff;padding:2.2mm 3.4mm 2.1mm;display:flex;flex-direction:column;justify-content:space-between">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.6mm">
+      <span style="font-size:10.8pt;font-weight:700;color:#1f3b4d">③ 讓學生直接手寫算式與作圖</span>
+      <span style="font-size:8.6pt;color:#4f5d66">數學的作答方式不應受限於電腦輸入介面，讓學生自然書寫與作圖</span>
     </div>
-    <div style="flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5mm;align-items:stretch">
+    <div style="flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4.6mm;align-items:stretch">
       <!-- 1. 複雜數學算式 -->
-      <div style="display:flex;flex-direction:column;justify-content:space-between;border-right:0.7pt solid #e4eaee;padding-right:4mm">
-        <div style="font-size:10.2pt;font-weight:700;color:#1f3b4d;margin-bottom:1.2mm">複雜數學算式</div>
-        <div style="height:29mm;background:#f5f8fa;border:0.8pt solid #d5dfe4;border-radius:1.2mm;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4mm;font-family:'Cambria Math','Times New Roman',Georgia,serif;color:#1f3b4d;margin-bottom:1.4mm">
-          <div style="font-size:12.2pt">log<sub>2</sub> <i>x</i> = 3</div>
-          <div style="font-size:12.2pt">2<i>x</i><sup>3</sup> &minus; 5<i>x</i><sup>2</sup> + 1</div>
-          <div style="font-size:12.2pt;display:flex;align-items:center;gap:1.2mm"><span>sin 60&deg; =</span><span style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.05;font-size:10pt"><span style="border-bottom:0.9pt solid #1f3b4d;padding:0 1mm">&radic;3</span><span>2</span></span></div>
+      <div style="display:flex;flex-direction:column;justify-content:flex-start;border-right:0.7pt solid #e4eaee;padding-right:3.8mm">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.1mm">
+          <span style="font-size:10pt;font-weight:700;color:#1f3b4d">複雜數學算式</span>
+          <span style="font-size:7.6pt;color:#5b6972">公式示意</span>
         </div>
-        <div style="font-size:9pt;color:#3d4d57;line-height:1.42;text-wrap:pretty">對數、多項式、三角函數、角度、根號與複雜方程式，不必用鍵盤拼湊符號，可直接手寫作答並進行 AI 檢查。</div>
+        <div style="height:27.5mm;background:#f5f8fa;border:0.8pt solid #d5dfe4;border-radius:1.2mm;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1mm;font-family:'Cambria Math','Times New Roman',Georgia,serif;color:#1f3b4d;margin-bottom:1.5mm">
+          <div style="font-size:11.8pt">log<sub>2</sub> <i>x</i> = 3</div>
+          <div style="font-size:11.8pt">2<i>x</i><sup>3</sup> &minus; 5<i>x</i><sup>2</sup> + 1</div>
+          <div style="font-size:11.8pt;display:flex;align-items:center;gap:1.2mm"><span>sin 60&deg; =</span><span style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.0;font-size:9.8pt"><span style="border-bottom:0.9pt solid #1f3b4d;padding:0 1mm">&radic;3</span><span>2</span></span></div>
+        </div>
+        <div style="font-size:8.7pt;color:#3d4d57;line-height:1.4;text-wrap:pretty">涵蓋對數、多項式、三角函數、角度、分數根號與複雜方程式；不必用鍵盤拼湊符號，可直接手寫作答並由 AI 協助檢查。</div>
       </div>
 
       <!-- 2. 數學作圖題 -->
-      <div style="display:flex;flex-direction:column;justify-content:space-between;border-right:0.7pt solid #e4eaee;padding-right:4mm">
-        <div style="font-size:10.2pt;font-weight:700;color:#1f3b4d;margin-bottom:1.2mm">數學作圖題</div>
-        <div style="height:29mm;background:#f5f8fa;border:0.8pt solid #d5dfe4;border-radius:1.2mm;display:flex;align-items:center;justify-content:center;margin-bottom:1.4mm;overflow:hidden">
+      <div style="display:flex;flex-direction:column;justify-content:flex-start;border-right:0.7pt solid #e4eaee;padding-right:3.8mm">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.1mm">
+          <span style="font-size:10pt;font-weight:700;color:#1f3b4d">數學作圖題</span>
+          <span style="font-size:7.6pt;color:#5b6972">作圖示意</span>
+        </div>
+        <div style="height:27.5mm;background:#f5f8fa;border:0.8pt solid #d5dfe4;border-radius:1.2mm;display:flex;align-items:center;justify-content:center;margin-bottom:1.5mm;overflow:hidden">
           <svg viewBox="0 0 200 100" style="width:100%;height:100%;display:block">
-            <!-- Grid -->
+            <!-- Equal-scale square grid (18 x 18 per unit, origin at 100, 50) -->
             <g stroke="#dce4e8" stroke-width="0.75">
-              <line x1="25" y1="0" x2="25" y2="100"/><line x1="50" y1="0" x2="50" y2="100"/><line x1="75" y1="0" x2="75" y2="100"/>
-              <line x1="125" y1="0" x2="125" y2="100"/><line x1="150" y1="0" x2="150" y2="100"/><line x1="175" y1="0" x2="175" y2="100"/>
-              <line x1="0" y1="25" x2="200" y2="25"/><line x1="0" y1="75" x2="200" y2="75"/>
+              <line x1="28" y1="0" x2="28" y2="100"/><line x1="46" y1="0" x2="46" y2="100"/><line x1="64" y1="0" x2="64" y2="100"/><line x1="82" y1="0" x2="82" y2="100"/>
+              <line x1="118" y1="0" x2="118" y2="100"/><line x1="136" y1="0" x2="136" y2="100"/><line x1="154" y1="0" x2="154" y2="100"/><line x1="172" y1="0" x2="172" y2="100"/>
+              <line x1="0" y1="14" x2="200" y2="14"/><line x1="0" y1="32" x2="200" y2="32"/>
+              <line x1="0" y1="68" x2="200" y2="68"/><line x1="0" y1="86" x2="200" y2="86"/>
             </g>
             <!-- Axes -->
-            <line x1="10" y1="50" x2="190" y2="50" stroke="#1f3b4d" stroke-width="1.6"/>
-            <line x1="100" y1="6" x2="100" y2="94" stroke="#1f3b4d" stroke-width="1.6"/>
-            <!-- Function line y = 2x -->
-            <line x1="42" y1="90" x2="158" y2="10" stroke="#2c7a8c" stroke-width="2.8" stroke-linecap="round"/>
-            <circle cx="100" cy="50" r="2.8" fill="#1f3b4d"/>
-            <circle cx="129" cy="30" r="2.8" fill="#2c7a8c"/>
-            <text x="146" y="25" font-size="12" font-weight="700" fill="#2c7a8c" font-family="sans-serif">y = 2x</text>
-            <text x="105" y="16" font-size="10" fill="#4f5d66" font-family="sans-serif">y</text>
-            <text x="182" y="45" font-size="10" fill="#4f5d66" font-family="sans-serif">x</text>
+            <line x1="14" y1="50" x2="186" y2="50" stroke="#1f3b4d" stroke-width="1.5"/>
+            <line x1="100" y1="5" x2="100" y2="95" stroke="#1f3b4d" stroke-width="1.5"/>
+            <!-- Function line y = 2x passing through (-1,-2)=(82,86), (0,0)=(100,50), (1,2)=(118,14) -->
+            <line x1="78.4" y1="93.2" x2="121.6" y2="6.8" stroke="#2c7a8c" stroke-width="2.6" stroke-linecap="round"/>
+            <circle cx="100" cy="50" r="2.7" fill="#1f3b4d"/>
+            <circle cx="118" cy="14" r="2.7" fill="#2c7a8c"/>
+            <text x="124" y="17" font-size="9.5" font-weight="600" fill="#2c7a8c" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">(1, 2)</text>
+            <text x="126" y="34" font-size="11.5" font-weight="700" fill="#2c7a8c" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">y = 2x</text>
+            <text x="89" y="13" font-size="9.5" fill="#4f5d66" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">y</text>
+            <text x="180" y="45" font-size="9.5" fill="#4f5d66" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">x</text>
           </svg>
         </div>
-        <div style="font-size:9pt;color:#3d4d57;line-height:1.42;text-wrap:pretty">學生可以直接在電子計算紙上繪製直線、函數與數學圖形，由系統辨識與檢查圖形是否正確。</div>
+        <div style="font-size:8.7pt;color:#3d4d57;line-height:1.4;text-wrap:pretty">學生可直接於電子計算紙上繪製直線、函數圖形與數學座標圖，由 AI 輔助辨識並檢視作圖內容。</div>
       </div>
 
       <!-- 3. 線性規劃題 -->
-      <div style="display:flex;flex-direction:column;justify-content:space-between">
-        <div style="font-size:10.2pt;font-weight:700;color:#1f3b4d;margin-bottom:1.2mm">線性規劃題</div>
-        <div style="height:29mm;background:#f5f8fa;border:0.8pt solid #d5dfe4;border-radius:1.2mm;display:flex;align-items:center;justify-content:center;margin-bottom:1.4mm;overflow:hidden">
+      <div style="display:flex;flex-direction:column;justify-content:flex-start">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.1mm">
+          <span style="font-size:10pt;font-weight:700;color:#1f3b4d">線性規劃題</span>
+          <span style="font-size:7.6pt;color:#5b6972">題型擴充方向</span>
+        </div>
+        <div style="height:27.5mm;background:#f5f8fa;border:0.8pt solid #d5dfe4;border-radius:1.2mm;display:flex;align-items:center;justify-content:center;margin-bottom:1.5mm;overflow:hidden">
           <svg viewBox="0 0 200 100" style="width:100%;height:100%;display:block">
             <!-- Grid -->
             <g stroke="#dce4e8" stroke-width="0.75">
@@ -720,378 +744,382 @@ a{color:var(--color-accent-700)}a:hover{color:var(--color-accent-800)}
             <circle cx="36" cy="30" r="2.8" fill="#43695a"/>
             <circle cx="96" cy="46" r="2.8" fill="#43695a"/>
             <circle cx="134" cy="84" r="2.8" fill="#43695a"/>
-            <text x="51" y="69" font-size="11.5" font-weight="700" fill="#2f5244" font-family="sans-serif">可行解區域</text>
+            <text x="51" y="69" font-size="11.5" font-weight="700" fill="#2f5244" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">可行解區域</text>
           </svg>
         </div>
-        <div style="font-size:9pt;color:#3d4d57;line-height:1.42;text-wrap:pretty">透過畫布呈現限制條件、圖形與可行解區域，突破選擇題及文字輸入框的限制。</div>
+        <div style="font-size:8.7pt;color:#3d4d57;line-height:1.4;text-wrap:pretty">透過電子計算紙呈現限制條件、數學圖形與可行解區域，讓學生能以手寫算式及圖形呈現解題過程。</div>
       </div>
     </div>
   </div>
 
   <!-- 頁尾核心句 -->
-  <div style="margin-top:2.2mm;background:#f3f7f5;border-left:3pt solid #43695a;border-radius:1mm;padding:1.4mm 4mm;font-size:10.6pt;font-weight:700;color:#1f3b4d;text-align:center">不只知道學生答對或答錯，更希望理解學生是怎麼想的。</div>
+  <div style="margin-top:2mm;background:#f3f7f5;border-left:3pt solid #43695a;border-radius:1mm;padding:1.3mm 4mm;font-size:10.4pt;font-weight:700;color:#1f3b4d;text-align:center">不只知道學生答對或答錯，更希望理解學生是怎麼想的。</div>
 
-  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:1.8mm;margin-top:auto"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 08</span></div>
+  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:1.6mm;margin-top:auto"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 08</span></div>
 </section>
 
-<section class="page" data-screen-label="09 課堂落地" style="padding:9.5mm 14mm 7mm;display:flex;flex-direction:column">
-  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:9.8pt;margin-bottom:1.5mm"><span style="font-weight:700;color:var(--color-accent-700)">二、我的能力｜教師端學習診斷設計</span><span style="color:var(--color-neutral-800)">全體班級 → 班級分析 → 個別學生 → 單元與技能 → 逐題作答紀錄</span></div>
-  <h1 style="font-size:22pt;line-height:1.2;font-weight:700;color:#1f3b4d;margin:0 0 0.8mm">從班級總覽，深入每位學生的學習弱點</h1>
-  <p style="font-size:11pt;color:#4f5d66;margin:0 0 2.6mm">讓老師及早發現需要幫助的學生，並掌握個別輔導的方向。</p>
+<section class="page" data-screen-label="09 課堂落地" style="padding:9.2mm 14mm 6.8mm;display:flex;flex-direction:column">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:1.4mm"><span style="font-weight:700;color:var(--color-accent-700)">二、我的能力｜教師端學習診斷設計</span><span style="color:var(--color-neutral-800)">全體班級 → 班級分析 → 個別學生 → 單元與技能 → 逐題作答紀錄</span></div>
+  <h1 style="font-size:23pt;line-height:1.18;font-weight:700;color:#1f3b4d;margin:0 0 0.8mm">讓老師及早發現學生的學習弱點</h1>
+  <p style="font-size:10.8pt;color:#4f5d66;margin:0 0 2.2mm">透過日常作答紀錄，掌握個別學生的輔導方向。</p>
 
-  <!-- 上方：真實課堂使用成果（4 統計指標） -->
-  <div style="background:#f4f7f8;border:0.9pt solid #cfd8dd;border-radius:1.5mm;padding:2mm 4mm;display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;align-items:center;gap:4mm;margin-bottom:2.2mm">
-    <div style="text-align:center"><div style="font-size:16.5pt;font-weight:700;color:#1f3b4d;line-height:1.1">2</div><div style="font-size:8.6pt;color:#4f5d66;margin-top:0.4mm">實際使用班級</div></div>
-    <div style="text-align:center;border-left:0.7pt solid #d8e1e6"><div style="font-size:16.5pt;font-weight:700;color:#1f3b4d;line-height:1.1">50</div><div style="font-size:8.6pt;color:#4f5d66;margin-top:0.4mm">位學生</div></div>
-    <div style="text-align:center;border-left:0.7pt solid #d8e1e6"><div style="font-size:16.5pt;font-weight:700;color:#1f3b4d;line-height:1.1">1,787</div><div style="font-size:8.6pt;color:#4f5d66;margin-top:0.4mm">筆真實作答紀錄</div></div>
-    <div style="text-align:center;border-left:0.7pt solid #d8e1e6"><div style="font-size:16.5pt;font-weight:700;color:#43695a;line-height:1.1">17</div><div style="font-size:8.6pt;color:#4f5d66;margin-top:0.4mm">位需關注學生（全班分析）</div></div>
-    <div style="font-size:8.2pt;color:#627079;border-left:0.7pt solid #d8e1e6;padding-left:3.5mm;white-space:nowrap">統計日期<br><strong style="color:#1f3b4d">2026-12-01</strong></div>
+  <!-- 上方：真實課堂使用成果（4 統計指標均勻置中，移除統計日期與多餘分隔線） -->
+  <div style="background:#f4f7f8;border:0.9pt solid #cfd8dd;border-radius:1.5mm;padding:1.4mm 4mm;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;gap:4mm;margin-bottom:0.8mm">
+    <div style="display:flex;flex-direction:column;align-items:center;justify-content:center"><div style="font-size:16pt;font-weight:700;color:#1f3b4d;line-height:1.05">2</div><div style="font-size:8.5pt;color:#4f5d66;margin-top:0.3mm">實際使用班級</div></div>
+    <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:0.7pt solid #d8e1e6"><div style="font-size:16pt;font-weight:700;color:#1f3b4d;line-height:1.05">50</div><div style="font-size:8.5pt;color:#4f5d66;margin-top:0.3mm">位學生</div></div>
+    <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:0.7pt solid #d8e1e6"><div style="font-size:16pt;font-weight:700;color:#1f3b4d;line-height:1.05">1,787</div><div style="font-size:8.5pt;color:#4f5d66;margin-top:0.3mm">筆真實作答紀錄</div></div>
+    <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:0.7pt solid #d8e1e6"><div style="font-size:16pt;font-weight:700;color:#43695a;line-height:1.05">17</div><div style="font-size:8.5pt;color:#4f5d66;margin-top:0.3mm">位需關注學生</div></div>
   </div>
+  <div style="font-size:7.6pt;color:#627079;margin:0 0 1.8mm 0.4mm">以上為實際使用紀錄，尚未進行學習成效對照實驗。</div>
 
-  <!-- 正文（精簡兩行） -->
-  <p style="font-size:9.8pt;line-height:1.5;color:#2c3942;margin:0 0 2.8mm;text-wrap:pretty">父親在教學現場很難即時掌握每位學生的學習狀況，往往要等到批改作業或考試後，才發現學生在哪些觀念上遇到困難。因此，我將日常作答紀錄整理成多層次學習分析，讓老師從班級總覽逐步深入至個別學生、單元、技能及逐題作答紀錄，作為安排個別輔導與補救教學的依據。</p>
+  <!-- 設計動機（精簡兩行） -->
+  <p style="font-size:9.5pt;line-height:1.45;color:#2c3942;margin:0 0 2.3mm;text-wrap:pretty">爸爸在教學現場很難即時掌握每位學生的學習弱點，往往要等到批改作業或考試後才發現問題。因此，我將學生平時的作答紀錄轉化為多層次學習分析，讓老師從班級、個別學生、單元、技能，一路追查到實際答錯的題目，作為個別輔導與補救教學的依據。</p>
 
-  <!-- 中下方：2×2 階層式實機診斷（同一匿名學生「學生 A」） -->
-  <div style="flex:1;display:flex;flex-direction:column;gap:2.6mm;min-height:0">
+  <!-- 中下方：2×2 連續式診斷案例（同一匿名「學生 A」：① → ② → ③ → ④） -->
+  <div style="flex:1;display:flex;flex-direction:column;gap:2.2mm;min-height:0">
     <!-- Row 1: ① → ② -->
-    <div style="display:grid;grid-template-columns:minmax(0,1fr) 5mm minmax(0,1fr);align-items:stretch;flex:1;min-height:0">
-      <div style="border:0.9pt solid #cfd8dd;border-top:2.4pt solid #1f3b4d;border-radius:1.4mm;background:#ffffff;padding:1.8mm 2.4mm;display:flex;flex-direction:column;justify-content:space-between">
-        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1mm">
-          <span style="font-size:10pt;font-weight:700;color:#1f3b4d">① 班級學習分析：哪些學生需要關注？</span>
-          <span style="font-size:8.2pt;color:#4f5d66">正常・需要留意・建議介入</span>
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) 5mm minmax(0,1fr);align-items:stretch;flex:1.08;min-height:0">
+      <div style="border:0.9pt solid #cfd8dd;border-top:2.4pt solid #1f3b4d;border-radius:1.4mm;background:#ffffff;padding:1.6mm 2.3mm;display:flex;flex-direction:column;justify-content:space-between;min-height:0">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:0.7mm">
+            <span style="font-size:9.8pt;font-weight:700;color:#1f3b4d">① 班級分析：誰需要幫助？</span>
+            <span style="font-size:8pt;font-weight:700;color:#43695a;background:#eef5f2;border-radius:0.8mm;padding:0.25mm 1.5mm">學生 A：67 題・正確率 61%</span>
+          </div>
         </div>
-        <div style="height:43.5mm;display:flex;align-items:center;justify-content:center;background:#fbfcfd;border:0.6pt solid #e4eaee;border-radius:0.8mm;overflow:hidden;padding:0.4mm">
-          <img src="images/p09_1_class_4k_tight.png" alt="班級學習分析：需要關注名單與學生狀態分類（已匿名）" style="width:100%;height:100%;object-fit:contain;display:block">
+        <div style="flex:1;min-height:0;display:flex;align-items:center;justify-content:center;background:#ffffff;border:0.6pt solid #e4eaee;border-radius:0.8mm;overflow:hidden;padding:0.4mm">
+          <img src="images/p09_1_class_4k_tight.png" alt="班級學習分析：需關注清單與學生 A 練習 67 題、正確率 61%（已匿名）" style="width:100%;height:100%;object-fit:contain;display:block">
         </div>
       </div>
 
       <div style="display:flex;align-items:center;justify-content:center;font-size:14pt;font-weight:700;color:#43695a">→</div>
 
-      <div style="border:0.9pt solid #cfd8dd;border-top:2.4pt solid #1f3b4d;border-radius:1.4mm;background:#ffffff;padding:1.8mm 2.4mm;display:flex;flex-direction:column;justify-content:space-between">
-        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1mm">
-          <span style="font-size:10pt;font-weight:700;color:#1f3b4d">② 個別學生分析：哪些單元需要補強？</span>
-          <span style="font-size:8.2pt;color:#4f5d66">匿名「學生 A」各單元差異</span>
+      <div style="border:0.9pt solid #cfd8dd;border-top:2.4pt solid #1f3b4d;border-radius:1.4mm;background:#ffffff;padding:1.6mm 2.3mm;display:flex;flex-direction:column;justify-content:space-between;min-height:0">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:0.7mm">
+            <span style="font-size:9.8pt;font-weight:700;color:#1f3b4d">② 單元分析：哪個單元需要補強？</span>
+            <span style="font-size:8pt;font-weight:700;color:#9b2c2c;background:#fdf2f2;border-radius:0.8mm;padding:0.25mm 1.5mm">坐標系與函數圖形：30 題・對 17 題・57%</span>
+          </div>
         </div>
-        <div style="height:43.5mm;display:flex;align-items:center;justify-content:center;background:#fbfcfd;border:0.6pt solid #e4eaee;border-radius:0.8mm;overflow:hidden;padding:0.4mm">
-          <img src="images/p09_2_student_units_4k.png" alt="個別學生各單元作答題數與正確率差異" style="width:100%;height:100%;object-fit:contain;display:block">
+        <div style="flex:1;min-height:0;display:flex;align-items:center;justify-content:center;background:#ffffff;border:0.6pt solid #e4eaee;border-radius:0.8mm;overflow:hidden;padding:0.4mm">
+          <img src="images/p09_2_student_units_trim.png" alt="學生 A 各單元學習狀況：坐標系與函數圖形 30 題、答對 17 題、正確率 57%" style="width:100%;height:100%;object-fit:contain;display:block">
         </div>
       </div>
     </div>
 
     <!-- Row 2: ③ → ④ -->
     <div style="display:grid;grid-template-columns:minmax(0,1fr) 5mm minmax(0,1fr);align-items:stretch;flex:1;min-height:0">
-      <div style="border:0.9pt solid #cfd8dd;border-top:2.4pt solid #43695a;border-radius:1.4mm;background:#ffffff;padding:1.8mm 2.4mm;display:flex;flex-direction:column;justify-content:space-between">
-        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1mm">
-          <span style="font-size:10pt;font-weight:700;color:#1f3b4d">③ 細部技能與趨勢：哪些觀念尚未掌握？</span>
-          <span style="font-size:8.2pt;color:#43695a;font-weight:700">資料不足時不急於判定能力</span>
+      <div style="border:0.9pt solid #cfd8dd;border-top:2.4pt solid #43695a;border-radius:1.4mm;background:#ffffff;padding:1.6mm 2.3mm;display:flex;flex-direction:column;justify-content:space-between;min-height:0">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:0.5mm">
+            <span style="font-size:9.8pt;font-weight:700;color:#1f3b4d">③ 技能分析：可能卡在哪個觀念？</span>
+            <span style="font-size:7.9pt;font-weight:700;color:#43695a;background:#eef5f2;border-radius:0.8mm;padding:0.25mm 1.4mm">絕對值不等式 4／9（44%）・中點坐標 3／6（50%）</span>
+          </div>
+          <div style="font-size:7.7pt;color:#5b6972;margin-bottom:0.8mm">題數偏少時標示「資料不足」，不因少量作答就直接認定學生未掌握該技能。</div>
         </div>
-        <div style="height:43.5mm;display:flex;align-items:center;justify-content:center;background:#fbfcfd;border:0.6pt solid #e4eaee;border-radius:0.8mm;overflow:hidden;padding:0.4mm">
-          <img src="images/p09_3_skills_trend_4k.png" alt="單元細部技能正確率、資料不足標示與學習趨勢圖" style="width:100%;height:100%;object-fit:contain;display:block">
+        <div style="flex:1;min-height:0;display:flex;align-items:center;justify-content:center;background:#ffffff;border:0.6pt solid #e4eaee;border-radius:0.8mm;overflow:hidden;padding:0.4mm">
+          <img src="images/p09_3a_skills_trim.png" alt="坐標系與函數圖形單元之技能分析與資料不足提示" style="width:100%;height:100%;object-fit:contain;display:block">
         </div>
       </div>
 
       <div style="display:flex;align-items:center;justify-content:center;font-size:14pt;font-weight:700;color:#43695a">→</div>
 
-      <div style="border:0.9pt solid #cfd8dd;border-top:2.4pt solid #43695a;border-radius:1.4mm;background:#ffffff;padding:1.8mm 2.4mm;display:flex;flex-direction:column;justify-content:space-between">
-        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1mm">
-          <span style="font-size:10pt;font-weight:700;color:#1f3b4d">④ 逐題作答紀錄：實際答錯了哪些題目？</span>
-          <span style="font-size:8.2pt;color:#4f5d66">原題・學生作答・正解・判分</span>
+      <div style="border:0.9pt solid #cfd8dd;border-top:2.4pt solid #43695a;border-radius:1.4mm;background:#ffffff;padding:1.6mm 2.3mm;display:flex;flex-direction:column;justify-content:space-between;min-height:0">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:0.5mm">
+            <span style="font-size:9.8pt;font-weight:700;color:#1f3b4d">④ 逐題作答紀錄：實際答錯了什麼？</span>
+            <span style="font-size:7.9pt;font-weight:700;color:#1f3b4d;background:#f0f4f7;border-radius:0.8mm;padding:0.25mm 1.4mm">中點坐標代表錯題｜原題・作答・正解・判分</span>
+          </div>
+          <div style="font-size:7.7pt;color:#5b6972;margin-bottom:0.8mm">直接回看學生 A 的實際錯題與作答內容，作為一對一講解與補救依據。</div>
         </div>
-        <div style="height:43.5mm;display:flex;align-items:center;justify-content:center;background:#fbfcfd;border:0.6pt solid #e4eaee;border-radius:0.8mm;overflow:hidden;padding:0.4mm">
-          <img src="images/p09_4_attempts_4k.png" alt="學生 A 逐題作答紀錄與正解對照" style="width:100%;height:100%;object-fit:contain;display:block">
+        <div style="flex:1;min-height:0;display:flex;align-items:center;justify-content:center;background:#ffffff;border:0.6pt solid #e4eaee;border-radius:0.8mm;overflow:hidden;padding:0.4mm">
+          <img src="images/p09_4_attempts_errors_crop.png" alt="學生 A 中點坐標兩筆實際錯題紀錄：原始題目、學生作答、標準答案與判分結果" style="width:100%;height:100%;object-fit:contain;display:block">
         </div>
       </div>
     </div>
   </div>
 
-  <!-- 頁尾核心句 -->
-  <div style="margin-top:2.8mm;background:#f3f7f5;border-left:3pt solid #43695a;border-radius:1mm;padding:1.6mm 4mm;font-size:10.6pt;font-weight:700;color:#1f3b4d;text-align:center">不必等到考試結束，老師就能從平時的練習紀錄發現學習問題。</div>
-
-  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:1.5mm;margin-top:auto"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 09</span></div>
+  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:2.2mm;margin-top:auto"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 09</span></div>
 </section>
 
 <section class="page" data-screen-label="10 教材匯入 1/2" style="padding:10.5mm 15mm 7.5mm;display:flex;flex-direction:column">
   <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:2.2mm"><span style="font-weight:700;color:var(--color-accent-700)">二、我的能力｜工程演進一：教材匯入流水線 V1→V3</span><span style="color:var(--color-neutral-800)">教材匯入演進 1 / 2</span></div>
   <h1 style="font-size:23pt;line-height:1.22;font-weight:700;color:#1f3b4d;margin:0 0 1mm">教材匯入 V1→V3：為什麼單一檔案格式走不通？</h1>
-  <p style="font-size:11.6pt;color:#4f5d66;margin:0 0 4.5mm">以技高數學 B2《銳角三角函數》真實例題，對照兩次失敗與雙來源分工的轉折</p>
+  <p style="font-size:11.6pt;color:#4f5d66;margin:0 0 4.2mm">以技高數學 B2《銳角三角函數》真實例題，對照兩次失敗與雙來源分工的轉折</p>
 
   <div style="flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5.5mm;min-height:0;align-items:stretch">
     <!-- V1：淡紅 -->
     <div style="display:flex;flex-direction:column;border:1.2pt solid #dfb5b0;border-radius:1.8mm;background:#ffffff;overflow:hidden">
-      <div style="background:#fbf1f0;border-bottom:1pt solid #ead0cd;padding:3mm 4mm">
+      <div style="background:#fbf1f0;border-bottom:1pt solid #ead0cd;padding:2.8mm 4mm">
         <div style="display:flex;justify-content:space-between;align-items:baseline">
           <span style="font-size:19pt;font-weight:700;color:#a9443d;line-height:1.1">V1 ✕</span>
           <span style="font-size:10.5pt;font-weight:700;color:#913832">圖形完整・公式失真</span>
         </div>
-        <div style="font-size:10pt;color:#6e4b48;margin-top:0.8mm;font-weight:500">純 PDF 解析｜PDF 會把數學題意改壞</div>
+        <div style="font-size:10pt;color:#6e4b48;margin-top:0.8mm;font-weight:500">使用 PDF｜PDF 會把數學題意改壞</div>
       </div>
-      <div style="flex:1;padding:3.2mm 4mm 3.5mm;display:flex;flex-direction:column;gap:2.5mm">
-        <div style="background:#fdf8f7;border:0.8pt solid #ecd6d4;border-radius:1.2mm;padding:2.4mm 3mm">
-          <div style="text-align:center;font-size:16pt;font-weight:700;color:#a9443d;margin-bottom:1.2mm">∠C = 900</div>
-          <div style="font-size:10.4pt;line-height:1.5;color:#2c3942">已知直角△ABC中，∠C = <span style="background:#f6d5d2;color:#8e2a23;font-weight:700;padding:0 1mm;border-radius:0.6mm">900</span>，AB = 3，BC = 2，試求 sinA、cosA。</div>
-          <div style="font-size:9.3pt;color:#6e4b48;margin-top:1.4mm;padding-top:1.2mm;border-top:0.6pt dashed #e6c6c2">常見失真：2³→<strong style="color:#a9443d">23</strong>、30°→<strong style="color:#a9443d">300</strong>、2sin²45°→<strong style="color:#a9443d">2sin2450</strong></div>
+      <div style="flex:1;padding:3.2mm 4mm 3.2mm;display:flex;flex-direction:column;justify-content:space-between">
+        <div style="background:#fdf8f7;border:0.8pt solid #ecd6d4;border-radius:1.2mm;padding:2.6mm 3.2mm;min-height:37mm;display:flex;flex-direction:column;justify-content:space-between">
+          <div>
+            <div style="text-align:center;font-size:19pt;font-weight:700;color:#a9443d;line-height:1.15;margin-bottom:1.6mm">∠C = 900</div>
+            <div style="font-size:10.6pt;line-height:1.5;color:#2c3942">已知直角△ABC中，∠C = <span style="background:#f6d5d2;color:#8e2a23;font-weight:700;padding:0 1mm;border-radius:0.6mm">900</span>，AB = 3，BC = 2，試求 sin A、cos A。</div>
+          </div>
+          <div style="font-size:9.3pt;color:#6e4b48;margin-top:1.8mm;padding-top:1.4mm;border-top:0.6pt dashed #e6c6c2">常見失真：2³→<strong style="color:#a9443d">23</strong>、30°→<strong style="color:#a9443d">300</strong>、2sin²45°→<strong style="color:#a9443d">2sin2450</strong></div>
         </div>
-        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1.5mm 0">
-          <svg viewBox="0 0 210 112" style="width:58mm;height:31mm;display:block" xmlns="http://www.w3.org/2000/svg">
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2mm 0">
+          <svg viewBox="0 0 210 112" style="width:70mm;height:37.5mm;display:block" xmlns="http://www.w3.org/2000/svg">
             <polygon points="44,92 174,92 44,18" fill="#ffffff" stroke="#1f3b4d" stroke-width="2.2" stroke-linejoin="round"/>
             <polyline points="44,78 58,78 58,92" fill="none" stroke="#1f3b4d" stroke-width="1.5"/>
-            <text x="27" y="98" font-size="14" font-weight="700" fill="#1f3b4d">C</text>
-            <text x="27" y="21" font-size="14" font-weight="700" fill="#1f3b4d">A</text>
-            <text x="180" y="98" font-size="14" font-weight="700" fill="#1f3b4d">B</text>
-            <text x="115" y="48" font-size="14" font-weight="700" fill="#1f3b4d">3</text>
-            <text x="104" y="108" font-size="14" font-weight="700" fill="#1f3b4d">2</text>
+            <text x="27" y="98" font-size="14" font-weight="700" fill="#1f3b4d" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">C</text>
+            <text x="27" y="21" font-size="14" font-weight="700" fill="#1f3b4d" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">A</text>
+            <text x="180" y="98" font-size="14" font-weight="700" fill="#1f3b4d" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">B</text>
+            <text x="115" y="48" font-size="14" font-weight="700" fill="#1f3b4d" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">3</text>
+            <text x="104" y="108" font-size="14" font-weight="700" fill="#1f3b4d" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">2</text>
           </svg>
-          <div style="font-size:8.6pt;color:#8a6c6a;margin-top:0.8mm">早期錯誤重現</div>
+          <div style="font-size:8.6pt;color:#8a6c6a;margin-top:1mm">早期錯誤重現</div>
         </div>
-        <div style="margin-top:auto;border-top:0.7pt solid #efe2e0;padding-top:2.2mm;font-size:10.3pt;line-height:1.56;color:#2c3942;text-wrap:pretty"><strong style="color:#a9443d">根因</strong>　PDF 文字層缺乏結構化公式語意，指數與角度符號被壓平成純數字，直接破壞後續出題正確性。</div>
+        <div style="min-height:27.5mm;border-top:0.7pt solid #efe2e0;padding-top:2mm">
+          <div style="font-size:10pt;font-weight:700;color:#a9443d;line-height:1.25;margin-bottom:0.9mm">問題原因</div>
+          <div style="font-size:9.9pt;line-height:1.5;color:#2c3942;text-wrap:pretty">我發現 PDF 雖能保留完整圖形，但擷取文字時容易遺失數學公式的結構，甚至改變原本的題意，因此改用 Word。</div>
+        </div>
       </div>
     </div>
 
     <!-- V2：淡橘 -->
     <div style="display:flex;flex-direction:column;border:1.2pt solid #e3c89d;border-radius:1.8mm;background:#ffffff;overflow:hidden">
-      <div style="background:#fcf5e8;border-bottom:1pt solid #edd9b7;padding:3mm 4mm">
+      <div style="background:#fcf5e8;border-bottom:1pt solid #edd9b7;padding:2.8mm 4mm">
         <div style="display:flex;justify-content:space-between;align-items:baseline">
           <span style="font-size:19pt;font-weight:700;color:#9a671f;line-height:1.1">V2 △</span>
           <span style="font-size:10.5pt;font-weight:700;color:#855717">公式正確・圖形破碎</span>
         </div>
-        <div style="font-size:10pt;color:#6e5a3d;margin-top:0.8mm;font-weight:500">純 DOCX 解析｜改用 Word，卻遇到新瓶頸</div>
+        <div style="font-size:10pt;color:#6e5a3d;margin-top:0.8mm;font-weight:500">改用 Word｜公式正確，卻遇到新瓶頸</div>
       </div>
-      <div style="flex:1;padding:3.2mm 4mm 3.5mm;display:flex;flex-direction:column;gap:2.5mm">
-        <div style="background:#fefcf7;border:0.8pt solid #efe1c6;border-radius:1.2mm;padding:2.4mm 3mm">
-          <div style="text-align:center;font-size:16pt;font-weight:700;color:#2f684e;margin-bottom:1.2mm">∠C = 90°</div>
-          <div style="font-size:10.4pt;line-height:1.5;color:#2c3942">已知直角△ABC中，<span style="background:#e3f1ea;color:#23533d;font-weight:700;padding:0 1mm;border-radius:0.6mm">∠C = 90°</span>，AB = 3，BC = 2，試求 sin A、cos A。</div>
-          <div style="font-size:9.3pt;color:#6e5a3d;margin-top:1.4mm;padding-top:1.2mm;border-top:0.6pt dashed #e9d7b6">方程式物件轉 LaTeX 準確保留，但圖形無法完整擷取</div>
+      <div style="flex:1;padding:3.2mm 4mm 3.2mm;display:flex;flex-direction:column;justify-content:space-between">
+        <div style="background:#fefcf7;border:0.8pt solid #efe1c6;border-radius:1.2mm;padding:2.6mm 3.2mm;min-height:37mm;display:flex;flex-direction:column;justify-content:space-between">
+          <div>
+            <div style="text-align:center;font-size:19pt;font-weight:700;color:#2f684e;line-height:1.15;margin-bottom:1.6mm">∠C = 90°</div>
+            <div style="font-size:10.6pt;line-height:1.5;color:#2c3942">已知直角△ABC中，<span style="background:#e3f1ea;color:#23533d;font-weight:700;padding:0 1mm;border-radius:0.6mm">∠C = 90°</span>，AB = 3，BC = 2，試求 sin A、cos A。</div>
+          </div>
+          <div style="font-size:9.3pt;color:#6e5a3d;margin-top:1.8mm;padding-top:1.4mm;border-top:0.6pt dashed #e9d7b6">Word 能準確保留公式與角度，但幾何圖形無法完整擷取</div>
         </div>
-        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1.5mm 0">
-          <svg viewBox="0 0 210 112" style="width:58mm;height:31mm;display:block" xmlns="http://www.w3.org/2000/svg">
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2mm 0">
+          <svg viewBox="0 0 210 112" style="width:70mm;height:37.5mm;display:block" xmlns="http://www.w3.org/2000/svg">
             <polyline points="44,28 44,92 152,92" fill="none" stroke="#1f3b4d" stroke-width="2.2" stroke-linecap="round"/>
             <line x1="72" y1="30" x2="150" y2="74" stroke="#b84a42" stroke-width="2.2" stroke-dasharray="6,5"/>
             <rect x="20" y="6" width="22" height="22" fill="#fbf1f0" stroke="#b84a42" stroke-width="1.3" stroke-dasharray="3,2" rx="2"/>
-            <text x="26" y="22" font-size="14" font-weight="700" fill="#1f3b4d">A</text>
-            <text x="27" y="98" font-size="14" font-weight="700" fill="#1f3b4d">C</text>
-            <text x="164" y="88" font-size="14" font-weight="700" fill="#1f3b4d">B</text>
-            <text x="114" y="38" font-size="14" font-weight="700" fill="#b84a42">3</text>
-            <text x="72" y="108" font-size="10.5" font-weight="700" fill="#9a671f">文字框分離・斜邊與記號遺失</text>
+            <text x="26" y="22" font-size="14" font-weight="700" fill="#1f3b4d" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">A</text>
+            <text x="27" y="98" font-size="14" font-weight="700" fill="#1f3b4d" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">C</text>
+            <text x="164" y="88" font-size="14" font-weight="700" fill="#1f3b4d" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">B</text>
+            <text x="114" y="38" font-size="14" font-weight="700" fill="#b84a42" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">3</text>
+            <text x="58" y="108" font-size="10.5" font-weight="700" fill="#9a671f" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">文字框分離・斜邊與記號遺失</text>
           </svg>
-          <div style="font-size:8.6pt;color:#8c7758;margin-top:0.8mm">早期錯誤重現</div>
+          <div style="font-size:8.6pt;color:#8c7758;margin-top:1mm">早期錯誤重現</div>
         </div>
-        <div style="margin-top:auto;border-top:0.7pt solid #f0e4ce;padding-top:2.2mm;font-size:10.3pt;line-height:1.56;color:#2c3942;text-wrap:pretty"><strong style="color:#9a671f">根因</strong>　Word 方程式物件能解決公式失真，但課本幾何圖常由多個線段與文字框拼湊，無法直接完整擷取。</div>
+        <div style="min-height:27.5mm;border-top:0.7pt solid #f0e4ce;padding-top:2mm">
+          <div style="font-size:10pt;font-weight:700;color:#9a671f;line-height:1.25;margin-bottom:0.9mm">新的問題</div>
+          <div style="font-size:9.9pt;line-height:1.5;color:#2c3942;text-wrap:pretty">Word 解決了公式失真的問題，但課本中的幾何圖形常由多個物件組成，無法完整擷取，讓我不得不重新思考做法。</div>
+        </div>
       </div>
     </div>
 
     <!-- V3：淡綠 -->
     <div style="display:flex;flex-direction:column;border:1.3pt solid #43695a;border-radius:1.8mm;background:#ffffff;overflow:hidden">
-      <div style="background:#edf5f1;border-bottom:1pt solid #c8ddd3;padding:3mm 4mm">
+      <div style="background:#edf5f1;border-bottom:1pt solid #c8ddd3;padding:2.8mm 4mm">
         <div style="display:flex;justify-content:space-between;align-items:baseline">
           <span style="font-size:19pt;font-weight:700;color:#2f684e;line-height:1.1">V3 ✓</span>
           <span style="font-size:10.5pt;font-weight:700;color:#25523d">公式與圖形完整</span>
         </div>
-        <div style="font-size:10pt;color:#395b4c;margin-top:0.8mm;font-weight:500">DOCX＋PDF 雙來源分工｜讓兩種格式各司其職</div>
+        <div style="font-size:10pt;color:#395b4c;margin-top:0.8mm;font-weight:500">Word ＋ PDF｜讓兩種格式各司其職</div>
       </div>
-      <div style="flex:1;padding:3.2mm 4mm 3.5mm;display:flex;flex-direction:column;gap:2.5mm">
-        <div style="background:#f6faf8;border:0.8pt solid #cde0d7;border-radius:1.2mm;padding:2.4mm 3mm">
-          <div style="text-align:center;font-size:16pt;font-weight:700;color:#2f684e;margin-bottom:1.2mm">∠C = 90°</div>
-          <div style="font-size:10.4pt;line-height:1.5;color:#2c3942"><strong style="color:#25523d">DOCX 文字與公式</strong>　已知直角△ABC中，∠C = 90°，AB = 3，BC = 2，試求 sin A、cos A。</div>
-          <div style="font-size:9.3pt;color:#2f684e;font-weight:700;margin-top:1.4mm;padding-top:1.2mm;border-top:0.6pt dashed #c5dcd0">PDF 專責擷取完整附圖，再以題目錨點整合</div>
+      <div style="flex:1;padding:3.2mm 4mm 3.2mm;display:flex;flex-direction:column;justify-content:space-between">
+        <div style="background:#f6faf8;border:0.8pt solid #cde0d7;border-radius:1.2mm;padding:2.6mm 3.2mm;min-height:37mm;display:flex;flex-direction:column;justify-content:space-between">
+          <div>
+            <div style="text-align:center;font-size:19pt;font-weight:700;color:#2f684e;line-height:1.15;margin-bottom:1.6mm">∠C = 90°</div>
+            <div style="font-size:10.6pt;line-height:1.5;color:#2c3942"><strong style="color:#25523d">Word 文字與公式</strong>　已知直角△ABC中，∠C = 90°，AB = 3，BC = 2，試求 sin A、cos A。</div>
+          </div>
+          <div style="font-size:9.3pt;color:#2f684e;font-weight:700;margin-top:1.8mm;padding-top:1.4mm;border-top:0.6pt dashed #c5dcd0">PDF 負責完整圖形，再與文字公式重新組合</div>
         </div>
-        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1.5mm 0">
-          <svg viewBox="0 0 210 112" style="width:58mm;height:31mm;display:block" xmlns="http://www.w3.org/2000/svg">
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2mm 0">
+          <svg viewBox="0 0 210 112" style="width:70mm;height:37.5mm;display:block" xmlns="http://www.w3.org/2000/svg">
             <polygon points="44,92 174,92 44,18" fill="#f7fbf9" stroke="#2f684e" stroke-width="2.4" stroke-linejoin="round"/>
             <polyline points="44,78 58,78 58,92" fill="none" stroke="#2f684e" stroke-width="1.6"/>
-            <text x="27" y="98" font-size="14" font-weight="700" fill="#2f684e">C</text>
-            <text x="27" y="21" font-size="14" font-weight="700" fill="#2f684e">A</text>
-            <text x="180" y="98" font-size="14" font-weight="700" fill="#2f684e">B</text>
-            <text x="115" y="48" font-size="14" font-weight="700" fill="#2f684e">3</text>
-            <text x="104" y="108" font-size="14" font-weight="700" fill="#2f684e">2</text>
+            <text x="27" y="98" font-size="14" font-weight="700" fill="#2f684e" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">C</text>
+            <text x="27" y="21" font-size="14" font-weight="700" fill="#2f684e" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">A</text>
+            <text x="180" y="98" font-size="14" font-weight="700" fill="#2f684e" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">B</text>
+            <text x="115" y="48" font-size="14" font-weight="700" fill="#2f684e" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">3</text>
+            <text x="104" y="108" font-size="14" font-weight="700" fill="#2f684e" font-family="'Noto Sans TC Local','Noto Sans TC',sans-serif">2</text>
           </svg>
-          <div style="font-size:8.6pt;color:#2f684e;font-weight:700;margin-top:0.8mm">實際匯入成果</div>
+          <div style="font-size:8.6pt;color:#2f684e;font-weight:700;margin-top:1mm">匯入成果示意</div>
         </div>
-        <div style="margin-top:auto;border-top:0.7pt solid #d8e7e0;padding-top:2.2mm;font-size:10.3pt;line-height:1.56;color:#2c3942;text-wrap:pretty"><strong style="color:#2f684e">決策</strong>　不再強求單一格式全包——DOCX 專責結構與公式，PDF 專責定位裁切完整圖形，再以題目錨點整合。</div>
+        <div style="min-height:27.5mm;border-top:0.7pt solid #d8e7e0;padding-top:2mm">
+          <div style="font-size:10pt;font-weight:700;color:#2f684e;line-height:1.25;margin-bottom:0.9mm">我的解法</div>
+          <div style="font-size:9.9pt;line-height:1.5;color:#2c3942;text-wrap:pretty">我不再強求單一格式解決所有問題，而是讓 Word 負責文字與公式，PDF 負責完整圖形，再將兩者重新組合。</div>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- 頁尾核心設計決策 -->
-  <div style="margin-top:4mm;border-top:1pt solid #cfd8dd;border-bottom:1pt solid #cfd8dd;padding:2.2mm 4mm;font-size:11.2pt;font-weight:700;color:#1f3b4d;text-align:center">與其不斷修補單一格式的缺點，不如重新思考架構，讓兩種格式各自處理擅長的部分。</div>
+  <!-- 頁尾核心句（沿用 P.09 定案樣式） -->
+  <div style="margin-top:2.8mm;background:#f3f7f5;border-left:3pt solid #43695a;border-radius:1mm;padding:1.4mm 4mm;font-size:10.4pt;font-weight:700;color:#1f3b4d;text-align:center">與其不斷修補單一格式的缺點，不如重新思考架構，讓兩種格式各自處理擅長的部分。</div>
 
-  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:2.5mm"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 10</span></div>
+  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:1.6mm;margin-top:auto"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 10</span></div>
 </section>
 
-<section class="page" data-screen-label="11 教材匯入 2/2" style="padding:10.5mm 15mm 7.5mm;display:flex;flex-direction:column">
-  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:2.2mm"><span style="font-weight:700;color:var(--color-accent-700)">二、我的能力｜教材匯入 V3 實作成果</span><span style="color:var(--color-neutral-800)">教材匯入演進 2 / 2</span></div>
-  <h1 style="font-size:23pt;line-height:1.22;font-weight:700;color:#1f3b4d;margin:0 0 1mm">從解決一次問題，到建立可重複使用的工具</h1>
-  <p style="font-size:11.6pt;color:#4f5d66;margin:0 0 4.5mm">讓未來新增教材，不必再從頭處理相同的問題。</p>
+<section class="page" data-screen-label="11 教材匯入 2/2" style="padding:10mm 15mm 7mm;display:flex;flex-direction:column">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:2mm"><span style="font-weight:700;color:var(--color-accent-700)">二、我的能力｜教材匯入 V3 實作成果</span><span style="color:var(--color-neutral-800)">教材匯入演進 2 / 2</span></div>
+  <h1 style="font-size:23pt;line-height:1.22;font-weight:700;color:#1f3b4d;margin:0 0 1mm">讓教材匯入成為可重複使用的工具</h1>
+  <p style="font-size:11.4pt;color:#4f5d66;margin:0 0 3.8mm">讓未來新增教材，不必再從頭處理相同的問題。</p>
 
-  <div style="flex:1;display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:9mm;min-height:0;align-items:stretch">
-    <!-- 左側（約 55%）：AI 教材匯入系統 V3 高解析實機畫面 -->
-    <div style="border:1pt solid #cfd8dd;border-radius:1.8mm;background:#f8fafb;padding:2.8mm;display:flex;flex-direction:column;min-height:0">
-      <div style="flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:1.2mm;background:#ffffff;border:0.6pt solid #e2e8ec;padding:1.5mm">
-        <img src="images/p11_import_v3_4k_tight.png" alt="AI 教材匯入系統 V3 實機介面：教材設定、Word與PDF雙來源上傳與執行匯入" style="width:100%;height:100%;object-fit:contain;display:block">
+  <div style="flex:1;display:grid;grid-template-columns:126mm minmax(0,1fr);gap:7.5mm;min-height:0;align-items:stretch">
+    <!-- 左側：AI 教材匯入系統 V3 高解析實機畫面 -->
+    <div style="border:1pt solid #cfd8dd;border-radius:1.6mm;background:#f8fafb;padding:2.2mm 2.4mm 2mm;display:flex;flex-direction:column;min-height:0">
+      <div style="flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:1mm;background:#ffffff;border:0.6pt solid #e2e8ec;padding:1mm">
+        <img src="images/p11_import_v3_4k_tight.png" alt="AI 教材匯入系統 V3 實機介面：教材設定、Word與PDF雙來源上傳與執行教材匯入" style="width:100%;height:100%;object-fit:contain;display:block">
       </div>
-      <div style="font-size:8.8pt;color:#5b6972;text-align:center;margin-top:2mm">實機介面｜AI 教材匯入系統 V3（課綱與冊別設定・Word／PDF 雙來源上傳・執行匯入）</div>
+      <div style="font-size:8.4pt;color:#5b6972;text-align:center;margin-top:1.6mm;line-height:1.35">實機介面｜AI 教材匯入系統 V3（① 教材設定・② Word／PDF 上傳・③ 執行匯入）</div>
     </div>
 
-    <!-- 右側（約 45%）：三個設計思考＋實際驗收成果 -->
-    <div style="display:flex;flex-direction:column;justify-content:space-between;padding:0.5mm 0">
-      <div style="display:flex;flex-direction:column;gap:5.2mm">
-        <div>
-          <div style="font-size:12.5pt;font-weight:700;color:#1f3b4d;margin-bottom:1.4mm">讓同一套工具持續重用</div>
-          <p style="font-size:11.2pt;line-height:1.65;margin:0;color:#2c3942;text-wrap:pretty">不同課綱、出版社與冊別的教材，都能透過統一的匯入流程處理，減少未來重複開發的工作。</p>
-        </div>
-
-        <div>
-          <div style="font-size:12.5pt;font-weight:700;color:#43695a;margin-bottom:1.4mm">寧可暫緩，也不要出錯</div>
-          <p style="font-size:11.2pt;line-height:1.65;margin:0;color:#2c3942;text-wrap:pretty">當題目與圖形無法確認是否正確配對時，我選擇保留人工複核，而不是直接提供給學生。</p>
-        </div>
-
-        <div>
-          <div style="font-size:12.5pt;font-weight:700;color:#1f3b4d;margin-bottom:1.4mm">建立自動化品質檢查</div>
-          <p style="font-size:11.2pt;line-height:1.65;margin:0;color:#2c3942;text-wrap:pretty">面對大量教材，逐題人工檢查既耗時又容易疏漏，因此我建立自動檢查機制，協助發現公式與圖形解析問題。</p>
-        </div>
+    <!-- 右側：三個設計重點（共用工具 → 自動檢查 → 人工把關） -->
+    <div style="display:grid;grid-template-rows:repeat(3,minmax(0,1fr));gap:4mm;min-height:0">
+      <div style="border:0.9pt solid #d2dce1;border-left:3.2pt solid #1f3b4d;border-radius:1.4mm;background:#f8fafb;padding:3.2mm 4.6mm;display:flex;flex-direction:column;justify-content:center">
+        <div style="font-size:15pt;font-weight:700;color:#1f3b4d;margin-bottom:1.8mm;line-height:1.28"><span style="color:#43695a;margin-right:1.5mm">01｜</span>同一套工具可以處理不同教材</div>
+        <p style="font-size:12.8pt;line-height:1.6;margin:0;color:#2c3942;text-wrap:pretty">我不希望每新增一本課本，就必須重新開發一次匯入程式。因此，我將教材匯入設計成共用工具，統一教材的資料格式，讓不同冊別與課綱的教材可以沿用相同流程，也為未來擴充其他出版社及學科預留空間。</p>
       </div>
 
-      <!-- 技高 B2 當次自動檢查紀錄 -->
-      <div style="background:#f3f7f5;border:1pt solid #c8ddd3;border-radius:1.6mm;padding:3.2mm 4.2mm;margin-top:4mm">
-        <div style="font-size:10pt;font-weight:700;color:#2f5244;margin-bottom:2mm">技高 B2 當次教材匯入自動檢查紀錄</div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:4mm;text-align:center;margin-bottom:2mm">
-          <div style="background:#ffffff;border:0.8pt solid #d2e2da;border-radius:1.2mm;padding:2.2mm 2mm">
-            <div style="font-size:20pt;font-weight:700;color:#2f684e;line-height:1.1">0</div>
-            <div style="font-size:9.6pt;color:#4f5d66;margin-top:0.8mm">公式缺失</div>
-          </div>
-          <div style="background:#ffffff;border:0.8pt solid #d2e2da;border-radius:1.2mm;padding:2.2mm 2mm">
-            <div style="font-size:20pt;font-weight:700;color:#2f684e;line-height:1.1">0</div>
-            <div style="font-size:9.6pt;color:#4f5d66;margin-top:0.8mm">公式解析失敗</div>
-          </div>
-        </div>
-        <div style="font-size:8.4pt;color:#5b6972;line-height:1.4">註：此為當次自動檢查紀錄，不代表整套題庫所有題目均已人工逐題確認。</div>
+      <div style="border:0.9pt solid #cadad2;border-left:3.2pt solid #43695a;border-radius:1.4mm;background:#f5f9f7;padding:3.2mm 4.6mm;display:flex;flex-direction:column;justify-content:center">
+        <div style="font-size:15pt;font-weight:700;color:#1f3b4d;margin-bottom:1.8mm;line-height:1.28"><span style="color:#43695a;margin-right:1.5mm">02｜</span>讓程式協助檢查教材</div>
+        <p style="font-size:12.8pt;line-height:1.6;margin:0;color:#2c3942;text-wrap:pretty">面對大量數學題目，逐題人工檢查既耗時又容易疏漏。因此，我將開發過程中曾經遇到的公式缺失、解析錯誤及圖形配對問題，納入自動檢查機制，減少未來重複發生相同錯誤的機會。</p>
+      </div>
+
+      <div style="border:0.9pt solid #d2dce1;border-left:3.2pt solid #1f3b4d;border-radius:1.4mm;background:#f8fafb;padding:3.2mm 4.6mm;display:flex;flex-direction:column;justify-content:center">
+        <div style="font-size:15pt;font-weight:700;color:#1f3b4d;margin-bottom:1.8mm;line-height:1.28"><span style="color:#43695a;margin-right:1.5mm">03｜</span>無法確認的題目交由人工檢查</div>
+        <p style="font-size:12.8pt;line-height:1.6;margin:0;color:#2c3942;text-wrap:pretty">自動化雖然可以節省大量時間，但我不能因為追求效率而忽略教材的正確性。當系統無法確認題目與圖形是否正確配對時，我選擇保留人工檢查，避免將可能有錯的題目直接提供給學生。</p>
       </div>
     </div>
   </div>
 
-  <!-- 頁尾核心句 -->
-  <div style="margin-top:3.8mm;border-top:1pt solid #cfd8dd;border-bottom:1pt solid #cfd8dd;padding:2mm 4mm;font-size:11.2pt;font-weight:700;color:#1f3b4d;text-align:center">讓一次解決問題的經驗，成為未來可以持續重用的成果。</div>
+  <!-- 頁尾核心句（沿用 P.10 定案樣式） -->
+  <div style="margin-top:3mm;background:#f3f7f5;border-left:3pt solid #43695a;border-radius:1mm;padding:1.4mm 4mm;font-size:10.4pt;font-weight:700;color:#1f3b4d;text-align:center">讓一次解決問題的經驗，成為未來可以持續重用的成果。</div>
 
-  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:2.2mm"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 11</span></div>
+  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:1.6mm;margin-top:auto"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 11</span></div>
 </section>
 
-<section class="page" data-screen-label="12 GenCode 1/2" style="padding:10mm 15mm 7.5mm;display:flex;flex-direction:column">
-  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:2mm"><span style="font-weight:700;color:var(--color-accent-700)">二、我的能力｜GenCode 三代架構演進</span><span style="color:var(--color-neutral-800)">GenCode 演進 1 / 2（失敗與重構）</span></div>
-  <h1 style="font-size:23pt;line-height:1.22;font-weight:700;color:#1f3b4d;margin:0 0 1mm">GenCode V1～V3：從生成失敗到三代架構拆解</h1>
-  <p style="font-size:11.4pt;color:#4f5d66;margin:0 0 2.8mm">縮小生成單位 → 抽離共用運算 → 標準化規格與驗證</p>
+<section class="page" data-screen-label="12 GenCode 1/2" style="padding:9.8mm 15mm 7mm;display:flex;flex-direction:column">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:1.8mm"><span style="font-weight:700;color:var(--color-accent-700)">二、我的能力｜GenCode 三代架構演進</span><span style="color:var(--color-neutral-800)">GenCode 演進 1 / 2（失敗與重構）</span></div>
+  <h1 style="font-size:23pt;line-height:1.2;font-weight:700;color:#1f3b4d;margin:0 0 0.8mm">GenCode V1～V3：在失敗中重新思考架構</h1>
+  <p style="font-size:11.2pt;color:#4f5d66;margin:0 0 2.4mm">拆開複雜程式 → 共用數學運算 → 統一規格與驗證</p>
 
-  <!-- 頁首引言 -->
-  <div style="background:#f7f9fa;border-left:3pt solid #1f3b4d;border-radius:1mm;padding:2.2mm 3.8mm;margin-bottom:4mm;font-size:10.3pt;line-height:1.58;color:#2c3942;text-wrap:pretty">
-    <p style="margin:0 0 1.2mm">我發現，直接讓 AI 出題，不僅可能出現數學錯誤，即使是同一題型，難度與變化程度也可能差異很大，讓基礎較弱的學生難以掌握解題方法。因此，我嘗試將課本例題轉化為參數化 Python 出題程式，在維持核心觀念、控制難度與變化範圍的前提下產生類題，讓學生透過反覆練習逐步掌握解題方法。</p>
-    <p style="margin:0;font-weight:700;color:#1f3b4d">實際開發後才發現，讓 AI 寫出程式並不難，真正困難的是如何從失敗中找出根本原因，並重新設計架構。</p>
+  <!-- 頁首設計動機與轉折 -->
+  <div style="background:#f7f9fa;border-left:3pt solid #1f3b4d;border-radius:1mm;padding:2mm 3.6mm;margin-bottom:3.2mm;font-size:10pt;line-height:1.52;color:#2c3942;text-wrap:pretty">
+    <p style="margin:0 0 1mm">直接讓 AI 出題，不僅可能出現數學錯誤，同一題型的難度與變化也可能差異很大。因此，我嘗試將課本例題轉化為 Python 出題程式，控制題目的難度及變化範圍，讓基礎較弱的學生也能透過類題練習逐步掌握解題方法。</p>
+    <p style="margin:0;font-weight:700;color:#1f3b4d">實際開發後才發現，真正困難的不是讓 AI 寫出程式，而是找出問題的原因，重新設計架構。</p>
   </div>
 
   <!-- 三代架構演進（V1 淡紅 → V2 淡橘 → V3 淡綠） -->
-  <div style="display:grid;grid-template-columns:minmax(0,1fr) 7mm minmax(0,1fr) 7mm minmax(0,1fr);margin-bottom:4.2mm;align-items:stretch">
-    <!-- V1｜單體生成 -->
-    <div style="background:#fbf1f0;border:1.2pt solid #dfb5b0;border-radius:1.8mm;padding:3mm 3.8mm;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
-      <div style="font-size:13.5pt;font-weight:700;color:#a9443d;margin-bottom:2mm">V1｜單體生成</div>
-      <div style="width:100%;height:34mm;background:#ffffff;border:1pt solid #e2b8b3;border-radius:1.4mm;padding:2.6mm 4mm;display:flex;flex-direction:column;justify-content:center;gap:1.8mm">
-        <div style="text-align:center;font-size:9.2pt;font-weight:700;color:#4f5d66;margin-bottom:0.4mm">單一 Python 程式（整個技能）</div>
-        <div style="height:3.2mm;background:#e4e9ec;border-radius:0.8mm"></div>
-        <div style="height:3.2mm;background:#e4e9ec;border-radius:0.8mm"></div>
-        <div style="height:3.4mm;background:#d16058;border-radius:0.8mm;display:flex;align-items:center;justify-content:flex-end;padding-right:1.5mm;color:#ffffff;font-size:7.5pt;font-weight:700">✕ 單題出錯</div>
-        <div style="height:3.2mm;background:#e4e9ec;border-radius:0.8mm"></div>
+  <div style="display:grid;grid-template-columns:minmax(0,1fr) 6.5mm minmax(0,1fr) 6.5mm minmax(0,1fr);margin-bottom:3.4mm;align-items:stretch">
+    <!-- V1｜集中式出題程式 -->
+    <div style="background:#fbf1f0;border:1.2pt solid #dfb5b0;border-radius:1.8mm;padding:2.4mm 3.4mm;display:flex;flex-direction:column;align-items:center;justify-content:flex-start">
+      <div style="font-size:12.6pt;font-weight:700;color:#a9443d;margin-bottom:1.8mm">V1｜集中式出題程式</div>
+      <div style="width:100%;height:31mm;background:#ffffff;border:1pt solid #e2b8b3;border-radius:1.4mm;padding:2.2mm 3.6mm;display:flex;flex-direction:column;justify-content:center;gap:1.6mm">
+        <div style="text-align:center;font-size:9pt;font-weight:700;color:#4f5d66;margin-bottom:0.3mm">單一 Python 程式（整個單元）</div>
+        <div style="height:2.9mm;background:#e4e9ec;border-radius:0.8mm"></div>
+        <div style="height:2.9mm;background:#e4e9ec;border-radius:0.8mm"></div>
+        <div style="height:3.2mm;background:#d16058;border-radius:0.8mm;display:flex;align-items:center;justify-content:flex-end;padding-right:1.5mm;color:#ffffff;font-size:7.4pt;font-weight:700">✕ 單題出錯</div>
+        <div style="height:2.9mm;background:#e4e9ec;border-radius:0.8mm"></div>
       </div>
-      <div style="font-size:10.5pt;font-weight:700;color:#913832;margin:2mm 0 1mm;text-align:center">一處出錯，整支受影響</div>
-      <div style="font-size:9.3pt;line-height:1.46;color:#4a3634;text-align:center">一個技能的所有題型集中在同一支程式；單次生成的程式規模太大，錯誤難以隔離。</div>
+      <div style="font-size:10pt;font-weight:700;color:#913832;margin:1.8mm 0 0.8mm;text-align:center">一處出錯，可能影響整支程式</div>
+      <div style="font-size:8.9pt;line-height:1.44;color:#4a3634;text-align:center;text-wrap:pretty">所有題型集中在同一支程式，一處出錯可能影響整支程式。</div>
     </div>
 
-    <div style="display:flex;align-items:center;justify-content:center;font-size:18pt;font-weight:700;color:#627079">→</div>
+    <div style="display:flex;align-items:center;justify-content:center;font-size:17pt;font-weight:700;color:#627079">→</div>
 
-    <!-- V2｜逐題拆解 -->
-    <div style="background:#fcf5e8;border:1.2pt solid #e3c89d;border-radius:1.8mm;padding:3mm 3.8mm;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
-      <div style="font-size:13.5pt;font-weight:700;color:#9a671f;margin-bottom:2mm">V2｜逐題拆解</div>
-      <div style="width:100%;height:34mm;display:flex;flex-direction:column;align-items:center;justify-content:center">
-        <div style="width:86%;background:#ffffff;border:1pt solid #c9a76e;border-radius:1.2mm;padding:1.4mm 2mm;text-align:center;font-size:9.4pt;font-weight:700;color:#6e4f1d">共用數學運算模組</div>
-        <svg viewBox="0 0 180 14" style="width:82%;height:4mm;display:block;overflow:visible">
+    <!-- V2｜逐題獨立生成 -->
+    <div style="background:#fcf5e8;border:1.2pt solid #e3c89d;border-radius:1.8mm;padding:2.4mm 3.4mm;display:flex;flex-direction:column;align-items:center;justify-content:flex-start">
+      <div style="font-size:12.6pt;font-weight:700;color:#9a671f;margin-bottom:1.8mm">V2｜逐題獨立生成</div>
+      <div style="width:100%;height:31mm;display:flex;flex-direction:column;align-items:center;justify-content:center">
+        <div style="width:86%;background:#ffffff;border:1pt solid #c9a76e;border-radius:1.2mm;padding:1.2mm 2mm;text-align:center;font-size:9pt;font-weight:700;color:#6e4f1d">共用數學運算模組</div>
+        <svg viewBox="0 0 180 14" style="width:82%;height:3.6mm;display:block;overflow:visible">
           <line x1="90" y1="0" x2="90" y2="7" stroke="#b58f50" stroke-width="1.3"/>
           <line x1="28" y1="7" x2="152" y2="7" stroke="#b58f50" stroke-width="1.3"/>
           <line x1="28" y1="7" x2="28" y2="14" stroke="#b58f50" stroke-width="1.3"/>
           <line x1="90" y1="7" x2="90" y2="14" stroke="#b58f50" stroke-width="1.3"/>
           <line x1="152" y1="7" x2="152" y2="14" stroke="#b58f50" stroke-width="1.3"/>
         </svg>
-        <div style="width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:2mm">
-          <div style="background:#ffffff;border:0.9pt solid #d4b886;border-radius:1mm;padding:1.6mm 1mm;text-align:center"><div style="font-size:8.6pt;font-weight:700;color:#4f5d66">題目 1</div><div style="height:2.4mm;background:#b9d0c4;border-radius:0.5mm;margin-top:1.4mm"></div></div>
-          <div style="background:#ffffff;border:0.9pt solid #d4b886;border-radius:1mm;padding:1.6mm 1mm;text-align:center"><div style="font-size:8.6pt;font-weight:700;color:#4f5d66">題目 2</div><div style="height:4.2mm;background:#e0b472;border-radius:0.5mm;margin-top:1.4mm"></div></div>
-          <div style="background:#ffffff;border:0.9pt solid #d4b886;border-radius:1mm;padding:1.6mm 1mm;text-align:center"><div style="font-size:8.6pt;font-weight:700;color:#4f5d66">題目 3</div><div style="height:2.4mm;background:#b9d0c4;border-radius:0.5mm;margin-top:1.4mm"></div></div>
+        <div style="width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:1.8mm">
+          <div style="background:#ffffff;border:0.9pt solid #d4b886;border-radius:1mm;padding:1.4mm 1mm;text-align:center"><div style="font-size:8.4pt;font-weight:700;color:#4f5d66">題目 1</div><div style="height:2.2mm;background:#b9d0c4;border-radius:0.5mm;margin-top:1.2mm"></div></div>
+          <div style="background:#ffffff;border:0.9pt solid #d4b886;border-radius:1mm;padding:1.4mm 1mm;text-align:center"><div style="font-size:8.4pt;font-weight:700;color:#4f5d66">題目 2</div><div style="height:3.8mm;background:#e0b472;border-radius:0.5mm;margin-top:1.2mm"></div></div>
+          <div style="background:#ffffff;border:0.9pt solid #d4b886;border-radius:1mm;padding:1.4mm 1mm;text-align:center"><div style="font-size:8.4pt;font-weight:700;color:#4f5d66">題目 3</div><div style="height:2.2mm;background:#b9d0c4;border-radius:0.5mm;margin-top:1.2mm"></div></div>
         </div>
       </div>
-      <div style="font-size:10.5pt;font-weight:700;color:#855717;margin:2mm 0 1mm;text-align:center">錯誤隔離，輸出格式仍不一致</div>
-      <div style="font-size:9.3pt;line-height:1.46;color:#54432a;text-align:center">拆成逐題獨立程式並抽離共用數學運算模組，但題目、答案與解析格式仍可能不一。</div>
+      <div style="font-size:10pt;font-weight:700;color:#855717;margin:1.8mm 0 0.8mm;text-align:center">減少互相影響，格式仍可能不一</div>
+      <div style="font-size:8.9pt;line-height:1.44;color:#54432a;text-align:center;text-wrap:pretty">每道原始例題獨立生成程式並抽離共用數學運算，但輸出格式仍可能不一致。</div>
     </div>
 
-    <div style="display:flex;align-items:center;justify-content:center;font-size:18pt;font-weight:700;color:#43695a">→</div>
+    <div style="display:flex;align-items:center;justify-content:center;font-size:17pt;font-weight:700;color:#43695a">→</div>
 
-    <!-- V3｜標準化組合 -->
-    <div style="background:#edf5f1;border:1.3pt solid #43695a;border-radius:1.8mm;padding:3mm 3.8mm;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
-      <div style="font-size:13.5pt;font-weight:700;color:#2f684e;margin-bottom:2mm">V3｜標準化組合</div>
-      <div style="width:100%;height:34mm;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2mm">
-        <div style="width:100%;display:grid;grid-template-columns:1fr 1fr;gap:2mm">
-          <div style="background:#ffffff;border:0.9pt solid #43695a;border-radius:1mm;padding:1.4mm 1mm;text-align:center;font-size:8.8pt;font-weight:700;color:#1f3b4d">共用數學運算</div>
-          <div style="background:#ffffff;border:0.9pt solid #43695a;border-radius:1mm;padding:1.4mm 1mm;text-align:center;font-size:8.8pt;font-weight:700;color:#1f3b4d">題型與答案規格</div>
+    <!-- V3｜標準化程式組合 -->
+    <div style="background:#edf5f1;border:1.3pt solid #43695a;border-radius:1.8mm;padding:2.4mm 3.4mm;display:flex;flex-direction:column;align-items:center;justify-content:flex-start">
+      <div style="font-size:12.6pt;font-weight:700;color:#2f684e;margin-bottom:1.8mm">V3｜標準化程式組合</div>
+      <div style="width:100%;height:31mm;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1mm">
+        <div style="width:100%;display:grid;grid-template-columns:1fr 1fr;gap:1.8mm">
+          <div style="background:#ffffff;border:0.9pt solid #43695a;border-radius:1mm;padding:1.2mm 1mm;text-align:center;font-size:8.5pt;font-weight:700;color:#1f3b4d">共用數學運算</div>
+          <div style="background:#ffffff;border:0.9pt solid #43695a;border-radius:1mm;padding:1.2mm 1mm;text-align:center;font-size:8.5pt;font-weight:700;color:#1f3b4d">統一題型與答案規格</div>
         </div>
-        <div style="font-size:9pt;font-weight:700;color:#43695a;line-height:0.9">↓</div>
-        <div style="width:100%;background:#ffffff;border:1pt solid #43695a;border-radius:1mm;padding:1.4mm 2mm;text-align:center;font-size:9.2pt;font-weight:700;color:#1f3b4d">標準化組合方式</div>
-        <div style="font-size:9pt;font-weight:700;color:#43695a;line-height:0.9">↓</div>
-        <div style="width:100%;background:#43695a;color:#ffffff;border-radius:1mm;padding:1.4mm 2mm;text-align:center;font-size:9.2pt;font-weight:700">獨立驗證機制 ✓</div>
+        <div style="font-size:8.6pt;font-weight:700;color:#43695a;line-height:0.85">↓</div>
+        <div style="width:100%;background:#ffffff;border:1pt solid #43695a;border-radius:1mm;padding:1.2mm 2mm;text-align:center;font-size:8.9pt;font-weight:700;color:#1f3b4d">元件標準化組合</div>
+        <div style="font-size:8.6pt;font-weight:700;color:#43695a;line-height:0.85">↓</div>
+        <div style="width:100%;background:#43695a;color:#ffffff;border-radius:1mm;padding:1.2mm 2mm;text-align:center;font-size:8.9pt;font-weight:700">獨立驗證機制 ✓</div>
       </div>
-      <div style="font-size:10.5pt;font-weight:700;color:#25523d;margin:2mm 0 1mm;text-align:center">統一規格，驗證後發布</div>
-      <div style="font-size:9.3pt;line-height:1.46;color:#2c4237;text-align:center">延續 V2 的逐題拆解與共用運算，建立統一題型與答案規格、組合方式及獨立驗證機制。</div>
+      <div style="font-size:10pt;font-weight:700;color:#25523d;margin:1.8mm 0 0.8mm;text-align:center">統一規格，驗證後發布</div>
+      <div style="font-size:8.9pt;line-height:1.44;color:#2c4237;text-align:center;text-wrap:pretty">延續 V2 的逐題拆解與共用運算，建立統一規格、元件組合方式與獨立驗證機制。</div>
     </div>
   </div>
 
-  <!-- 下方：兩段根因分析 -->
-  <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;gap:6mm;min-height:0;align-items:stretch">
-    <div style="border:0.9pt solid #cfd8dd;border-left:3pt solid #a9443d;border-radius:1.4mm;background:#ffffff;padding:3.2mm 4.2mm;display:flex;flex-direction:column;justify-content:center">
-      <h2 style="font-size:12.5pt;font-weight:700;color:#1f3b4d;margin:0 0 1.6mm">V1 的失敗讓我重新思考生成單位</h2>
-      <p style="margin:0;font-size:11pt;line-height:1.65;color:#2c3942;text-wrap:pretty">起初我以為只要改善 Prompt，或透過自動程式修復機制，就能解決生成失敗。但經過反覆嘗試後，我發現真正的問題在於單次生成的程式規模太大，因此決定將不同題目拆開處理。</p>
+  <!-- 下方：兩個真實開發思考區塊 -->
+  <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;gap:5.5mm;min-height:0;align-items:stretch">
+    <div style="border:0.9pt solid #cfd8dd;border-left:3.2pt solid #a9443d;border-radius:1.4mm;background:#ffffff;padding:2.8mm 4.2mm;display:flex;flex-direction:column;justify-content:center">
+      <h2 style="font-size:13.2pt;font-weight:700;color:#1f3b4d;margin:0 0 1.4mm;line-height:1.28"><span style="color:#a9443d">V1｜</span>為什麼一直修不好？</h2>
+      <p style="margin:0;font-size:10.8pt;line-height:1.58;color:#2c3942;text-wrap:pretty">起初我將同一個單元的所有題型集中在一支 Python 程式中，只要其中一種題型出錯，就可能影響整支程式。我反覆修改 Prompt，也嘗試讓 AI 自動修復程式，卻仍然遇到生成失敗的問題。後來我發現，問題不只是 AI 寫錯程式，而是我要求 AI 一次處理的工作太複雜。因此，我決定將不同題目拆開，並把重複使用的數學運算獨立出來。</p>
     </div>
-    <div style="border:0.9pt solid #cfd8dd;border-left:3pt solid #9a671f;border-radius:1.4mm;background:#ffffff;padding:3.2mm 4.2mm;display:flex;flex-direction:column;justify-content:center">
-      <h2 style="font-size:12.5pt;font-weight:700;color:#1f3b4d;margin:0 0 1.6mm">V2 的問題讓我開始思考標準化</h2>
-      <p style="margin:0;font-size:11pt;line-height:1.65;color:#2c3942;text-wrap:pretty">逐題拆解解決了錯誤隔離問題，也讓數學運算可以重複使用。但我發現，即使程式能正常執行，題目、選項、答案與解析的格式仍可能不一致，因此進一步思考如何建立統一規格與組合方式。</p>
+    <div style="border:0.9pt solid #cfd8dd;border-left:3.2pt solid #9a671f;border-radius:1.4mm;background:#ffffff;padding:2.8mm 4.2mm;display:flex;flex-direction:column;justify-content:center">
+      <h2 style="font-size:13.2pt;font-weight:700;color:#1f3b4d;margin:0 0 1.4mm;line-height:1.28"><span style="color:#9a671f">V2｜</span>程式能執行，就代表完成了嗎？</h2>
+      <p style="margin:0;font-size:10.8pt;line-height:1.58;color:#2c3942;text-wrap:pretty">將題目拆開後，即使某一道題目的程式出錯，也比較不會影響其他題目。但我又發現新的問題：有些選擇題的選項排成一行，有些卻分成四行；多小題的編號、答案及解析格式也不一致。我開始思考，能不能先制定共同規格，再讓 AI 依照規格完成程式？這成為 GenCode V3 的設計方向。</p>
     </div>
   </div>
 
-  <!-- 頁尾核心句 -->
-  <div style="margin-top:3.5mm;border-top:1pt solid #cfd8dd;border-bottom:1pt solid #cfd8dd;padding:1.8mm 4mm;font-size:11pt;font-weight:700;color:#1f3b4d;text-align:center">與其反覆修補錯誤，不如找出根本原因，重新設計架構。</div>
+  <!-- 頁尾核心句（沿用 P.10、P.11 定案樣式） -->
+  <div style="margin-top:2.8mm;background:#f3f7f5;border-left:3pt solid #43695a;border-radius:1mm;padding:1.4mm 4mm;font-size:10.4pt;font-weight:700;color:#1f3b4d;text-align:center">反覆除錯的過程讓我發現，有時真正需要修改的是架構，而不是程式。</div>
 
-  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:2mm"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 12</span></div>
+  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:1.6mm;margin-top:auto"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 12</span></div>
 </section>
 
-<section class="page" data-screen-label="13 GenCode 2/2" style="padding:10mm 15mm 7.5mm;display:flex;flex-direction:column">
-  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:2mm"><span style="font-weight:700;color:var(--color-accent-700)">二、我的能力｜從生活觀察到工程設計</span><span style="color:var(--color-neutral-800)">GenCode 演進 2 / 2（標準化組合架構）</span></div>
-  <h1 style="font-size:23pt;line-height:1.22;font-weight:700;color:#1f3b4d;margin:0 0 1mm">從西堤套餐想到的程式組合架構</h1>
-  <p style="font-size:11.4pt;color:#4f5d66;margin:0 0 2.6mm">先制定規格，再選擇合適的元件進行組合，而不是每次從頭生成。</p>
+<section class="page" data-screen-label="13 GenCode 2/2" style="padding:9.8mm 15mm 7mm;display:flex;flex-direction:column">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:1.8mm"><span style="font-weight:700;color:var(--color-accent-700)">二、我的能力｜從生活觀察到工程設計</span><span style="color:var(--color-neutral-800)">GenCode 演進 2 / 2（標準化組合架構）</span></div>
+  <h1 style="font-size:23pt;line-height:1.2;font-weight:700;color:#1f3b4d;margin:0 0 0.8mm">從西堤套餐想到的程式組合架構</h1>
+  <p style="font-size:11.2pt;color:#4f5d66;margin:0 0 2.4mm">先制定規格，再選擇合適的元件進行組合，而不是每次從頭生成。</p>
 
-  <!-- 頁首引言 -->
-  <div style="background:#f7f9fa;border-left:3pt solid #43695a;border-radius:1mm;padding:2mm 3.8mm;margin-bottom:3.8mm;font-size:10.1pt;line-height:1.56;color:#2c3942;text-wrap:pretty">
-    當我正在為 GenCode V2 的輸出格式不一致而困擾時，西堤套餐的設計給了我靈感：前菜、沙拉、主菜與飲料雖有不同選擇，但各自都有既定規格，不需每次從頭設計。我將這個想法應用到 GenCode V3——延續 V2 已抽離的共用數學運算，先建立題型、圖形與答案檢查規則，讓 AI 在既有規格與可重用模組的基礎上，協助完成出題程式。
+  <!-- 頁首故事 -->
+  <div style="background:#f7f9fa;border-left:3pt solid #43695a;border-radius:1mm;padding:2mm 3.6mm;margin-bottom:3.2mm;font-size:9.9pt;line-height:1.5;color:#2c3942;text-wrap:pretty">
+    <p style="margin:0 0 0.9mm">當我還在為 GenCode V2 的題目格式不一致而困擾時，我想到西堤的套餐設計。前菜、沙拉、主菜與飲料都有不同選擇，但每一道餐點都有既定規格，不需要每次重新設計菜單。</p>
+    <p style="margin:0">我開始思考，出題程式是不是也能採用相同的方式？延續 V2 的共用數學運算，先制定不同題型的規格與可重複使用的元件，再依照每道課本題目的需求，選擇合適的元件進行組合。這個想法成為 GenCode V3 的設計方向。</p>
   </div>
 
-  <!-- 第一段：西堤套餐對應四種程式概念 -->
+  <!-- 第一段：西堤套餐對應四種程式元件 -->
   <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4mm;align-items:stretch">
     <div style="border:1pt solid #cfd8dd;border-radius:1.6mm;background:#ffffff;padding:2.6mm 3mm;display:flex;flex-direction:column;align-items:center;text-align:center">
-      <div style="width:12mm;height:12mm;border-radius:50%;background:#f3f6f7;border:0.8pt solid #dce4e8;display:flex;align-items:center;justify-content:center;margin-bottom:1.6mm">
-        <svg viewBox="0 0 36 36" style="width:8.5mm;height:8.5mm">
+      <div style="width:14mm;height:14mm;border-radius:50%;background:#f3f6f7;border:0.8pt solid #dce4e8;display:flex;align-items:center;justify-content:center;margin-bottom:1.6mm">
+        <svg viewBox="0 0 36 36" style="width:10mm;height:10mm">
           <path d="M7,19 Q18,12 29,19 Z" fill="#43695a" opacity="0.85"/>
           <path d="M6,19 L30,19 L27,26 Q18,28 9,26 Z" fill="#c29563"/>
           <circle cx="15" cy="15" r="2" fill="#d97757"/>
           <circle cx="21" cy="15.5" r="1.8" fill="#e6b85c"/>
         </svg>
       </div>
-      <div style="font-size:9pt;font-weight:700;color:#43695a;letter-spacing:0.5pt">前菜</div>
-      <div style="font-size:11.2pt;font-weight:700;color:#1f3b4d;margin:0.4mm 0 1mm">題型規格</div>
-      <div style="font-size:9.1pt;line-height:1.45;color:#4f5d66">選擇題、填充題、<br>多小題、作圖題等</div>
+      <div style="font-size:11.4pt;font-weight:700;color:#1f3b4d;margin-bottom:1.2mm"><span style="color:#43695a">前菜｜</span>題型規格</div>
+      <div style="font-size:9.6pt;line-height:1.45;color:#4f5d66">選擇題、填充題、<br>多小題、作圖題等。</div>
     </div>
 
     <div style="border:1pt solid #cfd8dd;border-radius:1.6mm;background:#ffffff;padding:2.6mm 3mm;display:flex;flex-direction:column;align-items:center;text-align:center">
-      <div style="width:12mm;height:12mm;border-radius:50%;background:#f3f7f5;border:0.8pt solid #d4e3dc;display:flex;align-items:center;justify-content:center;margin-bottom:1.6mm">
-        <svg viewBox="0 0 36 36" style="width:8.5mm;height:8.5mm">
+      <div style="width:14mm;height:14mm;border-radius:50%;background:#f3f7f5;border:0.8pt solid #d4e3dc;display:flex;align-items:center;justify-content:center;margin-bottom:1.6mm">
+        <svg viewBox="0 0 36 36" style="width:10mm;height:10mm">
           <ellipse cx="14" cy="15" rx="6" ry="4.5" fill="#6b9e78" transform="rotate(-20 14 15)"/>
           <ellipse cx="22" cy="15" rx="6" ry="4.5" fill="#43695a" transform="rotate(20 22 15)"/>
           <ellipse cx="15" cy="22" rx="6" ry="4.2" fill="#82b38e" transform="rotate(15 15 22)"/>
@@ -1099,348 +1127,356 @@ a{color:var(--color-accent-700)}a:hover{color:var(--color-accent-800)}
           <circle cx="18" cy="18.5" r="2.2" fill="#d97757"/>
         </svg>
       </div>
-      <div style="font-size:9pt;font-weight:700;color:#43695a;letter-spacing:0.5pt">沙拉</div>
-      <div style="font-size:11.2pt;font-weight:700;color:#1f3b4d;margin:0.4mm 0 1mm">圖形配置</div>
-      <div style="font-size:9.1pt;line-height:1.45;color:#4f5d66">無附圖、座標圖、<br>幾何圖、函數圖形等</div>
+      <div style="font-size:11.4pt;font-weight:700;color:#1f3b4d;margin-bottom:1.2mm"><span style="color:#43695a">沙拉｜</span>圖形配置</div>
+      <div style="font-size:9.6pt;line-height:1.45;color:#4f5d66">無附圖、座標圖、<br>幾何圖、函數圖形等。</div>
     </div>
 
     <div style="border:1pt solid #cfd8dd;border-radius:1.6mm;background:#ffffff;padding:2.6mm 3mm;display:flex;flex-direction:column;align-items:center;text-align:center">
-      <div style="width:12mm;height:12mm;border-radius:50%;background:#f7f4f1;border:0.8pt solid #e5dcd4;display:flex;align-items:center;justify-content:center;margin-bottom:1.6mm">
-        <svg viewBox="0 0 36 36" style="width:8.5mm;height:8.5mm">
+      <div style="width:14mm;height:14mm;border-radius:50%;background:#f7f4f1;border:0.8pt solid #e5dcd4;display:flex;align-items:center;justify-content:center;margin-bottom:1.6mm">
+        <svg viewBox="0 0 36 36" style="width:10mm;height:10mm">
           <rect x="7" y="11" width="22" height="14" rx="6" fill="#8c5840"/>
           <line x1="13" y1="13" x2="11" y2="23" stroke="#5e3726" stroke-width="1.6" stroke-linecap="round"/>
           <line x1="19" y1="13" x2="17" y2="23" stroke="#5e3726" stroke-width="1.6" stroke-linecap="round"/>
           <line x1="25" y1="13" x2="23" y2="23" stroke="#5e3726" stroke-width="1.6" stroke-linecap="round"/>
         </svg>
       </div>
-      <div style="font-size:9pt;font-weight:700;color:#43695a;letter-spacing:0.5pt">主菜</div>
-      <div style="font-size:11.2pt;font-weight:700;color:#1f3b4d;margin:0.4mm 0 1mm">數學題目</div>
-      <div style="font-size:9.1pt;line-height:1.45;color:#4f5d66">共用數學運算、出題條件、<br>參數與題幹</div>
+      <div style="font-size:11.4pt;font-weight:700;color:#1f3b4d;margin-bottom:1.2mm"><span style="color:#43695a">主菜｜</span>數學題目</div>
+      <div style="font-size:9.6pt;line-height:1.45;color:#4f5d66">共用數學運算、出題條件、<br>參數與題幹。</div>
     </div>
 
     <div style="border:1pt solid #cfd8dd;border-radius:1.6mm;background:#ffffff;padding:2.6mm 3mm;display:flex;flex-direction:column;align-items:center;text-align:center">
-      <div style="width:12mm;height:12mm;border-radius:50%;background:#f8f5ef;border:0.8pt solid #e6dfd0;display:flex;align-items:center;justify-content:center;margin-bottom:1.6mm">
-        <svg viewBox="0 0 36 36" style="width:8.5mm;height:8.5mm">
+      <div style="width:14mm;height:14mm;border-radius:50%;background:#f8f5ef;border:0.8pt solid #e6dfd0;display:flex;align-items:center;justify-content:center;margin-bottom:1.6mm">
+        <svg viewBox="0 0 36 36" style="width:10mm;height:10mm">
           <line x1="21" y1="6" x2="19" y2="12" stroke="#1f3b4d" stroke-width="1.8" stroke-linecap="round"/>
           <polygon points="11,12 25,12 23,28 13,28" fill="#c79e65" stroke="#8f6c3d" stroke-width="1.2" stroke-linejoin="round"/>
           <line x1="10" y1="12" x2="26" y2="12" stroke="#8f6c3d" stroke-width="1.6" stroke-linecap="round"/>
         </svg>
       </div>
-      <div style="font-size:9pt;font-weight:700;color:#43695a;letter-spacing:0.5pt">飲料</div>
-      <div style="font-size:11.2pt;font-weight:700;color:#1f3b4d;margin:0.4mm 0 1mm">答案檢查規則</div>
-      <div style="font-size:9.1pt;line-height:1.45;color:#4f5d66">數值檢查、數學等價判分、<br>多小題及圖形判分等</div>
+      <div style="font-size:11.4pt;font-weight:700;color:#1f3b4d;margin-bottom:1.2mm"><span style="color:#43695a">飲料｜</span>答案檢查規則</div>
+      <div style="font-size:9.6pt;line-height:1.45;color:#4f5d66">數值判分、數學等價判分、<br>多小題及圖形判分等。</div>
     </div>
   </div>
 
-  <!-- 第二段：匯合括號 → 組合 → 獨立驗證 → 發布 → 練習 -->
-  <svg viewBox="0 0 800 22" style="width:100%;height:5.5mm;display:block;overflow:visible">
-    <line x1="95" y1="0" x2="95" y2="10" stroke="#43695a" stroke-width="1.4"/>
-    <line x1="298" y1="0" x2="298" y2="10" stroke="#43695a" stroke-width="1.4"/>
-    <line x1="502" y1="0" x2="502" y2="10" stroke="#43695a" stroke-width="1.4"/>
-    <line x1="705" y1="0" x2="705" y2="10" stroke="#43695a" stroke-width="1.4"/>
-    <line x1="95" y1="10" x2="705" y2="10" stroke="#43695a" stroke-width="1.4"/>
-    <line x1="400" y1="10" x2="400" y2="22" stroke="#43695a" stroke-width="1.6"/>
+  <!-- 第二段：匯合括號 → 相容性檢查 → 精簡五步流程 -->
+  <svg viewBox="0 0 800 20" style="width:100%;height:4.8mm;display:block;overflow:visible">
+    <line x1="95" y1="0" x2="95" y2="9" stroke="#43695a" stroke-width="1.4"/>
+    <line x1="298" y1="0" x2="298" y2="9" stroke="#43695a" stroke-width="1.4"/>
+    <line x1="502" y1="0" x2="502" y2="9" stroke="#43695a" stroke-width="1.4"/>
+    <line x1="705" y1="0" x2="705" y2="9" stroke="#43695a" stroke-width="1.4"/>
+    <line x1="95" y1="9" x2="705" y2="9" stroke="#43695a" stroke-width="1.4"/>
+    <line x1="400" y1="9" x2="400" y2="20" stroke="#43695a" stroke-width="1.6"/>
   </svg>
 
-  <div style="background:#edf5f1;border:1.1pt solid #43695a;border-radius:1.4mm;padding:2.2mm 4mm;text-align:center;font-size:10.6pt;font-weight:700;color:#1f3b4d">
-    相容性檢查：依照教材題目的需求，選擇相容元件並組合成 Python 出題程式
+  <div style="background:#edf5f1;border:1pt solid #43695a;border-radius:1.4mm;padding:1.7mm 4mm;text-align:center;font-size:9.8pt;font-weight:700;color:#1f3b4d;margin-bottom:1.8mm">
+    相容性檢查：並非所有元件皆可任意搭配，須依題目規格篩選相容元件後再組合
   </div>
 
-  <div style="text-align:center;font-size:10pt;font-weight:700;color:#43695a;line-height:1.2;margin:0.8mm 0">↓</div>
-
-  <div style="background:#1f3b4d;color:#ffffff;border-radius:1.4mm;padding:2.2mm 4mm;text-align:center;font-size:10.2pt;font-weight:700;letter-spacing:0.3pt;margin-bottom:4mm">
-    獨立驗證<span style="font-weight:400;font-size:9.2pt;color:#cfe0e8">（含 20 組出題參數抽樣檢查）</span>　→　通過後發布　→　學生正式練習<span style="font-weight:400;font-size:9.2pt;color:#cfe0e8">（由答案檢查規則獨立批改）</span>
+  <div style="background:#1f3b4d;color:#ffffff;border-radius:1.4mm;padding:2mm 3.6mm;display:flex;align-items:center;justify-content:center;gap:2.4mm;font-size:9.6pt;font-weight:700;margin-bottom:3.4mm">
+    <span>依照課本題目選擇合適元件</span>
+    <span style="color:#9ec4b5">→</span>
+    <span>組合 Python 出題程式</span>
+    <span style="color:#9ec4b5">→</span>
+    <span>獨立驗證與多組參數測試</span>
+    <span style="color:#9ec4b5">→</span>
+    <span>審查通過後發布</span>
+    <span style="color:#9ec4b5">→</span>
+    <span>學生正式練習</span>
   </div>
 
   <!-- 第三段：三組真實出題成果 -->
-  <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:2mm">
-    <span style="font-size:10.8pt;font-weight:700;color:#1f3b4d">實際成果｜同一支出題程式，依不同參數產生相同觀念的類題</span>
+  <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.8mm">
+    <span style="font-size:11pt;font-weight:700;color:#1f3b4d">實際成果｜同一個數學觀念，不同的題目條件與數值</span>
     <span style="font-size:8.8pt;color:#4f5d66">技高 B1 斜率單元實測・條件數值自動變化・標準答案由程式計算</span>
   </div>
 
-  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4.5mm;align-items:stretch">
-    <div style="border:0.9pt solid #cfd8dd;border-radius:1.4mm;background:#f8fafb;padding:2.6mm 3.4mm;display:flex;flex-direction:column;justify-content:space-between">
-      <div style="font-size:9.2pt;font-weight:700;color:#43695a;margin-bottom:1mm">類題 A｜出題參數組一</div>
-      <div style="font-size:9.8pt;line-height:1.5;color:#2c3942;margin-bottom:1.6mm">若直線通過點 <strong>(−1, a)</strong> 與 <strong>(a, 1)</strong>，且其斜率為 <strong>−2</strong>，試求 a 之值。</div>
-      <div style="border-top:0.6pt solid #dce4e8;padding-top:1.4mm;display:flex;justify-content:space-between;align-items:baseline;font-size:9.6pt">
-        <span style="color:#4f5d66">程式計算正解</span>
-        <span style="font-weight:700;color:#1f3b4d">a = −3<span style="font-weight:400;font-size:8.6pt;color:#5b6972;margin-left:1.5mm">（2x + y + 5 = 0）</span></span>
+  <div style="flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4.5mm;align-items:stretch;min-height:0">
+    <div style="border:0.9pt solid #cfd8dd;border-top:2.2pt solid #43695a;border-radius:1.4mm;background:#f8fafb;padding:2.6mm 3.6mm;display:flex;flex-direction:column;justify-content:space-between">
+      <div>
+        <div style="font-size:9.6pt;font-weight:700;color:#43695a;margin-bottom:1.2mm">類題 A｜出題參數組一</div>
+        <div style="font-size:10.6pt;line-height:1.52;color:#2c3942">若直線通過點 <strong>(−1, a)</strong> 與 <strong>(a, 1)</strong>，且其斜率為 <strong>−2</strong>，試求 a 之值。</div>
+      </div>
+      <div style="border-top:0.6pt solid #dce4e8;padding-top:1.6mm;margin-top:1.6mm;display:flex;justify-content:space-between;align-items:baseline">
+        <span style="font-size:9.4pt;color:#4f5d66">程式計算正解</span>
+        <span style="font-size:11pt;font-weight:700;color:#1f3b4d">a = −3<span style="font-weight:400;font-size:8.6pt;color:#5b6972;margin-left:1.5mm">（2x + y + 5 = 0）</span></span>
       </div>
     </div>
 
-    <div style="border:0.9pt solid #cfd8dd;border-radius:1.4mm;background:#f8fafb;padding:2.6mm 3.4mm;display:flex;flex-direction:column;justify-content:space-between">
-      <div style="font-size:9.2pt;font-weight:700;color:#43695a;margin-bottom:1mm">類題 B｜出題參數組二</div>
-      <div style="font-size:9.8pt;line-height:1.5;color:#2c3942;margin-bottom:1.6mm">若直線通過點 <strong>(−6, 0)</strong> 與 <strong>(1, a)</strong>，且其斜率為 <strong>3</strong>，試求 a 之值。</div>
-      <div style="border-top:0.6pt solid #dce4e8;padding-top:1.4mm;display:flex;justify-content:space-between;align-items:baseline;font-size:9.6pt">
-        <span style="color:#4f5d66">程式計算正解</span>
-        <span style="font-weight:700;color:#1f3b4d">a = 21<span style="font-weight:400;font-size:8.6pt;color:#5b6972;margin-left:1.5mm">（3x − y + 18 = 0）</span></span>
+    <div style="border:0.9pt solid #cfd8dd;border-top:2.2pt solid #43695a;border-radius:1.4mm;background:#f8fafb;padding:2.6mm 3.6mm;display:flex;flex-direction:column;justify-content:space-between">
+      <div>
+        <div style="font-size:9.6pt;font-weight:700;color:#43695a;margin-bottom:1.2mm">類題 B｜出題參數組二</div>
+        <div style="font-size:10.6pt;line-height:1.52;color:#2c3942">若直線通過點 <strong>(−6, 0)</strong> 與 <strong>(1, a)</strong>，且其斜率為 <strong>3</strong>，試求 a 之值。</div>
+      </div>
+      <div style="border-top:0.6pt solid #dce4e8;padding-top:1.6mm;margin-top:1.6mm;display:flex;justify-content:space-between;align-items:baseline">
+        <span style="font-size:9.4pt;color:#4f5d66">程式計算正解</span>
+        <span style="font-size:11pt;font-weight:700;color:#1f3b4d">a = 21<span style="font-weight:400;font-size:8.6pt;color:#5b6972;margin-left:1.5mm">（3x − y + 18 = 0）</span></span>
       </div>
     </div>
 
-    <div style="border:0.9pt solid #cfd8dd;border-radius:1.4mm;background:#f8fafb;padding:2.6mm 3.4mm;display:flex;flex-direction:column;justify-content:space-between">
-      <div style="font-size:9.2pt;font-weight:700;color:#43695a;margin-bottom:1mm">類題 C｜出題參數組三</div>
-      <div style="font-size:9.8pt;line-height:1.5;color:#2c3942;margin-bottom:1.6mm">若直線通過點 <strong>(3, 3)</strong> 與 <strong>(−2, a)</strong>，且其斜率為 <strong>2</strong>，試求 a 之值。</div>
-      <div style="border-top:0.6pt solid #dce4e8;padding-top:1.4mm;display:flex;justify-content:space-between;align-items:baseline;font-size:9.6pt">
-        <span style="color:#4f5d66">程式計算正解</span>
-        <span style="font-weight:700;color:#1f3b4d">a = −7<span style="font-weight:400;font-size:8.6pt;color:#5b6972;margin-left:1.5mm">（2x − y − 3 = 0）</span></span>
+    <div style="border:0.9pt solid #cfd8dd;border-top:2.2pt solid #43695a;border-radius:1.4mm;background:#f8fafb;padding:2.6mm 3.6mm;display:flex;flex-direction:column;justify-content:space-between">
+      <div>
+        <div style="font-size:9.6pt;font-weight:700;color:#43695a;margin-bottom:1.2mm">類題 C｜出題參數組三</div>
+        <div style="font-size:10.6pt;line-height:1.52;color:#2c3942">若直線通過點 <strong>(3, 3)</strong> 與 <strong>(−2, a)</strong>，且其斜率為 <strong>2</strong>，試求 a 之值。</div>
+      </div>
+      <div style="border-top:0.6pt solid #dce4e8;padding-top:1.6mm;margin-top:1.6mm;display:flex;justify-content:space-between;align-items:baseline">
+        <span style="font-size:9.4pt;color:#4f5d66">程式計算正解</span>
+        <span style="font-size:11pt;font-weight:700;color:#1f3b4d">a = −7<span style="font-weight:400;font-size:8.6pt;color:#5b6972;margin-left:1.5mm">（2x − y − 3 = 0）</span></span>
       </div>
     </div>
   </div>
 
-  <!-- 頁尾核心句 -->
-  <div style="margin-top:auto;padding-top:3mm">
-    <div style="border-top:1pt solid #cfd8dd;border-bottom:1pt solid #cfd8dd;padding:1.8mm 4mm;font-size:11pt;font-weight:700;color:#1f3b4d;text-align:center">將生活中的標準化組合概念，轉化為可重用的工程設計。</div>
-    <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:2mm"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 13</span></div>
-  </div>
+  <!-- 頁尾核心句（沿用 P.10～P.12 定案樣式） -->
+  <div style="margin-top:2.8mm;background:#f3f7f5;border-left:3pt solid #43695a;border-radius:1mm;padding:1.4mm 4mm;font-size:10.4pt;font-weight:700;color:#1f3b4d;text-align:center">生活中的觀察，也能成為解決程式問題的靈感。</div>
+
+  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:1.6mm;margin-top:auto"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 13</span></div>
 </section>
 
-<section class="page" data-screen-label="14 協作除錯與現況" style="padding:9.5mm 14mm 7mm;display:flex;flex-direction:column">
-  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:1.8mm"><span style="font-weight:700;color:var(--color-accent-700)">二、我的能力｜真實使用與持續改善</span><span style="color:var(--color-neutral-800)">歷史學生回報 × 即時回報機制 × 持續改善</span></div>
-  <h1 style="font-size:22.5pt;line-height:1.2;font-weight:700;color:#1f3b4d;margin:0 0 0.8mm">上線之後，才是真正的考驗</h1>
-  <p style="font-size:11.2pt;color:#4f5d66;margin:0 0 3.2mm">學生的真實回饋，讓我發現自己測試時未曾遇到的問題。</p>
+<section class="page" data-screen-label="14 協作除錯與現況" style="padding:9.2mm 14mm 6.8mm;display:flex;flex-direction:column">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:1.6mm"><span style="font-weight:700;color:var(--color-accent-700)">二、我的能力｜真實使用與持續改善</span><span style="color:var(--color-neutral-800)">歷史學生回報 × 即時回報機制 × 持續改善</span></div>
+  <h1 style="font-size:23pt;line-height:1.18;font-weight:700;color:#1f3b4d;margin:0 0 0.7mm">上線之後，才是真正的考驗</h1>
+  <p style="font-size:11pt;color:#4f5d66;margin:0 0 2.6mm">學生的真實回饋，讓我發現自己測試時未曾遇到的問題。</p>
 
-  <!-- 上半部：三張真實歷史學生 Bug 回報（等寬等高，完整去個資） -->
-  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4.5mm;margin-bottom:3.5mm;align-items:stretch">
-    <div style="border:0.9pt solid #dfb5b0;border-top:2.4pt solid #a9443d;border-radius:1.4mm;background:#ffffff;padding:2mm 2.6mm;display:flex;flex-direction:column;justify-content:space-between">
-      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.2mm">
-        <span style="font-size:10.2pt;font-weight:700;color:#1f3b4d">案例一｜答案誤判</span>
-        <span style="font-size:8.4pt;color:#a9443d;font-weight:600">2026/10/04・歷史回報</span>
+  <!-- 上半部：三張真實歷史學生 Bug 回報（等寬等高，放大關鍵錯誤區，完整去個資） -->
+  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4.2mm;margin-bottom:2.8mm;align-items:stretch">
+    <div style="border:0.9pt solid #dfb5b0;border-top:2.4pt solid #a9443d;border-radius:1.4mm;background:#ffffff;padding:1.8mm 2.4mm;display:flex;flex-direction:column;justify-content:space-between">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1mm">
+        <span style="font-size:10pt;font-weight:700;color:#1f3b4d">案例一｜學生答對卻被判錯</span>
+        <span style="font-size:8pt;color:#a9443d;font-weight:600">2026/10/04・歷史回報</span>
       </div>
-      <div style="height:44mm;background:#fbfcfd;border:0.6pt solid #e4eaee;border-radius:0.8mm;padding:0.8mm;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:1.4mm">
-        <img src="images/p14_bug1_equiv_err.png" alt="學生歷史回報：根號答案等價卻被判錯" style="width:100%;height:100%;object-fit:contain;display:block">
+      <div style="height:52mm;background:#ffffff;border:0.8pt solid #e4c6c3;border-radius:0.8mm;padding:0.4mm;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:1.2mm">
+        <img src="images/p14_bug1_equiv_err_crop.png" alt="學生歷史回報：根號答案等價卻被判錯" style="width:100%;height:100%;object-fit:contain;display:block">
       </div>
-      <div style="font-size:8.7pt;line-height:1.42;color:#3d4d57">學生輸入的根號答案與標準答案數學上相同，卻被系統判錯。</div>
+      <div style="font-size:8.9pt;line-height:1.42;color:#3d4d57">學生輸入的根號答案與標準答案數學上相同，卻被系統判錯。</div>
     </div>
 
-    <div style="border:0.9pt solid #dfb5b0;border-top:2.4pt solid #a9443d;border-radius:1.4mm;background:#ffffff;padding:2mm 2.6mm;display:flex;flex-direction:column;justify-content:space-between">
-      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.2mm">
-        <span style="font-size:10.2pt;font-weight:700;color:#1f3b4d">案例二｜數學標準答案錯誤</span>
-        <span style="font-size:8.4pt;color:#a9443d;font-weight:600">2026/11/19・歷史回報</span>
+    <div style="border:0.9pt solid #dfb5b0;border-top:2.4pt solid #a9443d;border-radius:1.4mm;background:#ffffff;padding:1.8mm 2.4mm;display:flex;flex-direction:column;justify-content:space-between">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1mm">
+        <span style="font-size:10pt;font-weight:700;color:#1f3b4d">案例二｜系統標準答案錯誤</span>
+        <span style="font-size:8pt;color:#a9443d;font-weight:600">2026/11/19・歷史回報</span>
       </div>
-      <div style="height:44mm;background:#fbfcfd;border:0.6pt solid #e4eaee;border-radius:0.8mm;padding:0.8mm;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:1.4mm">
+      <div style="height:52mm;background:#ffffff;border:0.8pt solid #e4c6c3;border-radius:0.8mm;padding:0.4mm;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:1.2mm">
         <img src="images/p14_bug2_slope_ans.png" alt="學生歷史回報：直線斜率部分標準答案錯誤" style="width:100%;height:100%;object-fit:contain;display:block">
       </div>
-      <div style="font-size:8.7pt;line-height:1.42;color:#3d4d57">直線斜率題目中，系統提供的部分標準答案存在數學錯誤。</div>
+      <div style="font-size:8.9pt;line-height:1.42;color:#3d4d57">直線斜率題目中，系統提供的部分標準答案存在數學錯誤。</div>
     </div>
 
-    <div style="border:0.9pt solid #dfb5b0;border-top:2.4pt solid #a9443d;border-radius:1.4mm;background:#ffffff;padding:2mm 2.6mm;display:flex;flex-direction:column;justify-content:space-between">
-      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.2mm">
-        <span style="font-size:10.2pt;font-weight:700;color:#1f3b4d">案例三｜AI 回覆格式異常</span>
-        <span style="font-size:8.4pt;color:#a9443d;font-weight:600">2026/10/07・歷史回報</span>
+    <div style="border:0.9pt solid #dfb5b0;border-top:2.4pt solid #a9443d;border-radius:1.4mm;background:#ffffff;padding:1.8mm 2.4mm;display:flex;flex-direction:column;justify-content:space-between">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1mm">
+        <span style="font-size:10pt;font-weight:700;color:#1f3b4d">案例三｜AI 回覆格式異常</span>
+        <span style="font-size:8pt;color:#a9443d;font-weight:600">2026/10/07・歷史回報</span>
       </div>
-      <div style="height:44mm;background:#f7f6f2;border:0.6pt solid #e4eaee;border-radius:0.8mm;padding:0.8mm;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:1.4mm">
-        <img src="images/p14_bug3_json_leak.png" alt="學生歷史回報：AI 回覆內部資料格式直接顯示" style="width:100%;height:100%;object-fit:contain;display:block">
+      <div style="height:52mm;background:#f7f6f2;border:0.8pt solid #e4c6c3;border-radius:0.8mm;padding:0.4mm;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:1.2mm">
+        <img src="images/p14_bug3_json_leak_crop.png" alt="學生歷史回報：AI 回覆內部資料格式直接顯示" style="width:100%;height:100%;object-fit:contain;display:block">
       </div>
-      <div style="font-size:8.7pt;line-height:1.42;color:#3d4d57">AI 回覆的內部資料格式直接顯示給學生，影響正常使用。</div>
+      <div style="font-size:8.9pt;line-height:1.42;color:#3d4d57">AI 回覆的內部資料格式直接顯示給學生，影響正常使用。</div>
     </div>
   </div>
 
-  <!-- 中段：我的解決方式（左側現行實機畫面＋右側說明） -->
-  <div style="font-size:11.5pt;font-weight:700;color:#1f3b4d;margin-bottom:2mm">我的解決方式：建立即時 Bug 回報機制</div>
-  <div style="flex:1;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1.15fr);gap:7mm;min-height:0;align-items:stretch;margin-bottom:3.2mm">
+  <!-- 中段：我的解決方式（左側現行實機畫面＋右側設計思考） -->
+  <div style="font-size:11.6pt;font-weight:700;color:#1f3b4d;margin-bottom:1.8mm">我的解決方式：建立即時 Bug 回報機制</div>
+  <div style="flex:1;display:grid;grid-template-columns:minmax(0,0.98fr) minmax(0,1.22fr);gap:6.5mm;min-height:0;align-items:stretch;margin-bottom:2.8mm">
     <!-- 左側：現行系統實機介面（按鈕 + 截圖上傳視窗） -->
-    <div style="border:1pt solid #43695a;border-radius:1.5mm;background:#f4f8f6;padding:2.2mm 2.8mm;display:flex;flex-direction:column;justify-content:space-between">
-      <div style="display:grid;grid-template-columns:0.85fr 1.25fr;gap:2.8mm;align-items:center;flex:1;min-height:0">
-        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2mm">
-          <div style="background:#ffffff;border:0.7pt solid #cfd8dd;border-radius:1mm;padding:2mm 2.5mm;width:100%;display:flex;align-items:center;justify-content:center">
+    <div style="border:1pt solid #43695a;border-radius:1.5mm;background:#f4f8f6;padding:2mm 2.6mm;display:flex;flex-direction:column;justify-content:space-between;min-height:0">
+      <div style="display:grid;grid-template-columns:0.82fr 1.28fr;gap:2.6mm;align-items:center;flex:1;min-height:0">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.8mm">
+          <div style="background:#ffffff;border:0.7pt solid #cfd8dd;border-radius:1mm;padding:1.8mm 2.2mm;width:100%;display:flex;align-items:center;justify-content:center">
             <img src="images/p14_bug_btn_4k.png" alt="練習頁面的 Bug 回報按鈕" style="width:100%;height:auto;display:block">
           </div>
           <div style="font-size:8.4pt;color:#2f5244;font-weight:700;text-align:center">練習頁一鍵開啟 →</div>
         </div>
-        <div style="height:44mm;background:#ffffff;border:0.7pt solid #cfd8dd;border-radius:1mm;padding:0.8mm;display:flex;align-items:center;justify-content:center;overflow:hidden">
+        <div style="height:47.5mm;background:#ffffff;border:0.7pt solid #cfd8dd;border-radius:1mm;padding:0.6mm;display:flex;align-items:center;justify-content:center;overflow:hidden">
           <img src="images/p14_bug_modal_4k.png" alt="現行 Bug 回報視窗與截圖上傳介面" style="width:100%;height:100%;object-fit:contain;display:block">
         </div>
       </div>
-      <div style="font-size:8.2pt;color:#4f5d66;text-align:center;margin-top:1.2mm">現行系統介面｜支援電腦貼上與 iPad 選取截圖，並自動記錄當前網址</div>
+      <div style="font-size:8.2pt;color:#4f5d66;text-align:center;margin-top:1.1mm">現行系統介面｜支援電腦貼上與 iPad 選取截圖，並自動記錄當前網址</div>
     </div>
 
-    <!-- 右側：正文說明 -->
-    <div style="display:flex;flex-direction:column;justify-content:center;gap:2.6mm;font-size:10.3pt;line-height:1.6;color:#2c3942;text-wrap:pretty">
-      <p style="margin:0">系統上線後，學生陸續反映題目錯誤、答案誤判及介面異常等問題。為了讓學生不用費力描述問題，我在出題頁面加入 <strong>Bug 回報功能</strong>，讓學生直接上傳截圖，並由系統記錄當前網址。</p>
-      <p style="margin:0">收到回報後，我利用截圖與網址定位問題，與 AI 協作分析原因、修改程式及測試驗收。</p>
-      <p style="margin:0;font-weight:700;color:#1f3b4d">我不希望只修正被回報的那一道題目，而是進一步找出共同原因，改善共用機制。</p>
+    <!-- 右側：設計思考正文（放大字級提升辨識度） -->
+    <div style="display:flex;flex-direction:column;justify-content:center;gap:2.6mm;font-size:11.6pt;line-height:1.6;color:#2c3942;text-wrap:pretty">
+      <p style="margin:0">系統真正進入課堂後，我才發現，自己測試時沒有遇到的問題，學生卻可能在實際使用中碰到。</p>
+      <p style="margin:0">為了讓學生不用花時間描述問題，我在出題頁面加入 <strong style="color:#1f3b4d">Bug 回報功能</strong>，只要上傳截圖，系統就會自動記錄當前網址，方便我快速找到發生問題的位置。</p>
+      <p style="margin:0">收到回報後，我會與 AI 一起分析原因、修改程式並重新測試。<strong style="color:#1f3b4d">我不希望只修好學生回報的那一道題目，而是進一步檢查其他題目是否也可能發生相同問題，改善共用程式。</strong></p>
     </div>
   </div>
 
-  <!-- 底部：五步持續改善流程圖 -->
-  <div style="display:grid;grid-template-columns:1fr 4.5mm 1fr 4.5mm 1.15fr 4.5mm 0.85fr 4.5mm 0.85fr;align-items:center;margin-bottom:2.8mm;text-align:center">
-    <div style="background:#edf5f1;border:0.9pt solid #43695a;border-radius:1.2mm;padding:1.6mm 1.5mm;font-size:9.3pt;font-weight:700;color:#1f3b4d">學生發現問題並回報</div>
-    <div style="font-size:11pt;font-weight:700;color:#43695a">→</div>
-    <div style="background:#edf5f1;border:0.9pt solid #43695a;border-radius:1.2mm;padding:1.6mm 1.5mm;font-size:9.3pt;font-weight:700;color:#1f3b4d">取得截圖與網址</div>
-    <div style="font-size:11pt;font-weight:700;color:#43695a">→</div>
-    <div style="background:#edf5f1;border:0.9pt solid #43695a;border-radius:1.2mm;padding:1.6mm 1.5mm;font-size:9.3pt;font-weight:700;color:#1f3b4d">分析問題、AI 協作修正</div>
-    <div style="font-size:11pt;font-weight:700;color:#43695a">→</div>
-    <div style="background:#edf5f1;border:0.9pt solid #43695a;border-radius:1.2mm;padding:1.6mm 1.5mm;font-size:9.3pt;font-weight:700;color:#1f3b4d">測試與驗收</div>
-    <div style="font-size:11pt;font-weight:700;color:#43695a">→</div>
-    <div style="background:#43695a;color:#ffffff;border-radius:1.2mm;padding:1.6mm 1.5mm;font-size:9.3pt;font-weight:700">持續改善</div>
+  <!-- 底部：四步簡化改善流程 -->
+  <div style="display:grid;grid-template-columns:1fr 5mm 1fr 5mm 1.25fr 5mm 1fr;align-items:center;margin-bottom:1.2mm;text-align:center">
+    <div style="background:#edf5f1;border:0.9pt solid #43695a;border-radius:1.2mm;padding:1.7mm 2mm;font-size:9.8pt;font-weight:700;color:#1f3b4d">學生回報問題</div>
+    <div style="font-size:11.5pt;font-weight:700;color:#43695a">→</div>
+    <div style="background:#edf5f1;border:0.9pt solid #43695a;border-radius:1.2mm;padding:1.7mm 2mm;font-size:9.8pt;font-weight:700;color:#1f3b4d">取得截圖與網址</div>
+    <div style="font-size:11.5pt;font-weight:700;color:#43695a">→</div>
+    <div style="background:#edf5f1;border:0.9pt solid #43695a;border-radius:1.2mm;padding:1.7mm 2mm;font-size:9.8pt;font-weight:700;color:#1f3b4d">分析原因、AI 協作修正</div>
+    <div style="font-size:11.5pt;font-weight:700;color:#43695a">→</div>
+    <div style="background:#43695a;color:#ffffff;border-radius:1.2mm;padding:1.7mm 2mm;font-size:9.8pt;font-weight:700">重新測試與驗收</div>
   </div>
-
-  <!-- 頁尾核心句 -->
-  <div style="background:#1f3b4d;color:#ffffff;border-radius:1.2mm;padding:1.8mm 4mm;font-size:10.8pt;font-weight:700;text-align:center;letter-spacing:0.3pt">上線不是開發的終點，而是持續改善的起點。</div>
 
   <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:1.8mm;margin-top:auto"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 14</span></div>
 </section>
 
-<section class="page" data-screen-label="15 個人反思" style="padding:10mm 15mm 7.5mm;display:flex;flex-direction:column">
-  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:1.8mm"><span style="font-weight:700;color:#43695a">三、認識我｜個人學習與成長</span><span style="color:var(--color-neutral-800)">真實開發歷程的體會</span></div>
-  <h1 style="font-size:23pt;line-height:1.22;font-weight:700;color:#1f3b4d;margin:0 0 1mm">這個專案教會我的事</h1>
-  <p style="font-size:11.4pt;color:#4f5d66;margin:0 0 3.5mm">從一個學習網站的構想，到學會面對真實世界的問題。</p>
+<section class="page" data-screen-label="15 個人反思" style="padding:9.2mm 14.5mm 6.8mm;display:flex;flex-direction:column">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:1.4mm"><span style="font-weight:700;color:#43695a">三、認識我｜個人學習與成長</span><span style="color:var(--color-neutral-800)">真實開發歷程的體會</span></div>
+  <h1 style="font-size:23pt;line-height:1.18;font-weight:700;color:#1f3b4d;margin:0 0 0.7mm">這個專案教會我的事</h1>
+  <p style="font-size:11.2pt;color:#4f5d66;margin:0 0 2.4mm">這段開發經歷，改變了我看待問題與解決問題的方式。</p>
 
   <!-- 上半部：我在 AI 時代的開發角色 -->
-  <div style="font-size:11.2pt;font-weight:700;color:#1f3b4d;margin-bottom:2mm">我在 AI 時代的開發角色</div>
-  <div style="display:grid;grid-template-columns:1fr 9mm 1.38fr 9mm 1fr;align-items:stretch;margin-bottom:2.2mm">
+  <div style="font-size:13pt;font-weight:700;color:#1f3b4d;margin-bottom:1.6mm">我在 AI 時代的開發角色</div>
+  <div style="display:grid;grid-template-columns:1fr 7mm 1.52fr 7mm 1fr;align-items:stretch;margin-bottom:1.8mm">
     <!-- 爸爸 -->
-    <div style="border:1pt solid #cfd8dd;border-radius:1.6mm;background:#f8fafb;padding:2.6mm 3.4mm;display:flex;flex-direction:column;justify-content:space-between;text-align:center">
+    <div style="border:1pt solid #cfd8dd;border-radius:1.6mm;background:#f8fafb;padding:2.2mm 2.8mm;display:flex;flex-direction:column;justify-content:space-between;text-align:center">
       <div>
-        <div style="font-size:11.5pt;font-weight:700;color:#1f3b4d">爸爸</div>
-        <div style="font-size:9.3pt;font-weight:700;color:#4f5d66;margin:0.5mm 0 1.6mm">要求嚴格、注重細節的客戶</div>
+        <div style="font-size:14pt;font-weight:700;color:#1f3b4d;line-height:1.15">爸爸</div>
+        <div style="font-size:10.6pt;font-weight:700;color:#4f5d66;margin:0.5mm 0 1.2mm">要求嚴格、注重細節的客戶</div>
       </div>
-      <div style="border-top:0.6pt solid #dce4e8;padding-top:1.5mm;font-size:9.1pt;line-height:1.48;color:#3d4d57">提出真實教學需求・構想有時不明確<br>注重細節・反覆提出修改意見</div>
+      <div style="border-top:0.6pt solid #dce4e8;padding-top:1.3mm;font-size:10.5pt;line-height:1.42;color:#3d4d57">提出真實教學需求<br>提供實際使用回饋・反覆修改</div>
     </div>
 
     <div style="display:flex;align-items:center;justify-content:center;font-size:15pt;font-weight:700;color:#43695a">⇄</div>
 
-    <!-- 我（中央放大突出） -->
-    <div style="border:1.5pt solid #43695a;border-radius:1.6mm;background:#edf5f1;padding:2.8mm 4mm;display:flex;flex-direction:column;justify-content:space-between;text-align:center">
+    <!-- 我（中央視覺重點） -->
+    <div style="border:1.6pt solid #43695a;border-radius:1.6mm;background:#edf5f1;padding:2.2mm 3.2mm;display:flex;flex-direction:column;justify-content:space-between;text-align:center">
       <div>
-        <div style="font-size:12.5pt;font-weight:700;color:#1f3b4d">我</div>
-        <div style="font-size:9.8pt;font-weight:700;color:#2f684e;margin:0.4mm 0 1.6mm">開發廠商、系統分析師與開發者</div>
+        <div style="font-size:14.5pt;font-weight:700;color:#1f3b4d;line-height:1.15">我</div>
+        <div style="font-size:11pt;font-weight:700;color:#2f684e;margin:0.5mm 0 1.2mm">開發廠商、系統分析師與開發者</div>
       </div>
-      <div style="border-top:0.7pt solid #c4dbd0;padding-top:1.5mm;font-size:9.3pt;line-height:1.5;color:#1f3b4d;font-weight:500">反覆溝通、釐清需求・分析問題與根本原因<br>設計架構與明確規格・轉化為清楚 Prompt・測試與驗收</div>
+      <div style="border-top:0.7pt solid #c4dbd0;padding-top:1.3mm;font-size:10.5pt;line-height:1.42;color:#1f3b4d;font-weight:500">反覆溝通釐清需求・分析問題與原因<br>設計架構與規格・轉化 Prompt・測試驗收</div>
     </div>
 
     <div style="display:flex;align-items:center;justify-content:center;font-size:15pt;font-weight:700;color:#43695a">⇄</div>
 
     <!-- AI -->
-    <div style="border:1pt solid #cfd8dd;border-radius:1.6mm;background:#f8fafb;padding:2.6mm 3.4mm;display:flex;flex-direction:column;justify-content:space-between;text-align:center">
+    <div style="border:1pt solid #cfd8dd;border-radius:1.6mm;background:#f8fafb;padding:2.2mm 2.8mm;display:flex;flex-direction:column;justify-content:space-between;text-align:center">
       <div>
-        <div style="font-size:11.5pt;font-weight:700;color:#1f3b4d">AI</div>
-        <div style="font-size:9.3pt;font-weight:700;color:#4f5d66;margin:0.5mm 0 1.6mm">任勞任怨的超強程式設計師</div>
+        <div style="font-size:14pt;font-weight:700;color:#1f3b4d;line-height:1.15">AI</div>
+        <div style="font-size:10.6pt;font-weight:700;color:#4f5d66;margin:0.5mm 0 1.2mm">任勞任怨的程式設計師</div>
       </div>
-      <div style="border-top:0.6pt solid #dce4e8;padding-top:1.5mm;font-size:9.1pt;line-height:1.48;color:#3d4d57">依據規格協助實作・程式除錯<br>反覆修改・協助測試</div>
+      <div style="border-top:0.6pt solid #dce4e8;padding-top:1.3mm;font-size:10.5pt;line-height:1.42;color:#3d4d57">依據規格協助實作<br>程式除錯與反覆修改・協助測試</div>
     </div>
   </div>
 
-  <div style="background:#1f3b4d;color:#ffffff;border-radius:1.2mm;padding:1.5mm 4mm;text-align:center;font-size:9.6pt;font-weight:700;letter-spacing:0.3pt;margin-bottom:2.8mm">由我負責最終驗收、交付成果，並持續接收使用者回饋。</div>
+  <!-- 角色分工總結條 -->
+  <div style="background:#f3f7f5;border-left:3pt solid #43695a;border-radius:1mm;padding:1.3mm 4mm;text-align:center;font-size:10.6pt;font-weight:700;color:#1f3b4d;margin-bottom:2.4mm">由我負責最終驗收、交付成果，並持續接收使用者回饋。</div>
 
-  <p style="font-size:10.1pt;line-height:1.62;color:#2c3942;margin:0 0 4.5mm;text-wrap:pretty">如果把這個專案比喻成一家軟體開發公司，爸爸就像一位要求嚴格、非常注重細節的客戶，有時連他自己也無法清楚描述想要的功能；AI 則是我任勞任怨的超強程式設計師，即使一改再改仍能協助實作。我扮演開發廠商與系統分析師的角色，透過反覆溝通釐清真正的需求，再轉化為明確的規格與 Prompt。我逐漸體會到，下 Prompt 的關鍵不在指令寫得多長，而在於自己有沒有先把問題想清楚；最後的判斷、測試與驗收，仍然是我的責任。</p>
+  <!-- 中間角色說明 -->
+  <div style="font-size:11.6pt;line-height:1.54;color:#2c3942;margin:0 0 3.2mm;text-wrap:pretty">
+    <p style="margin:0 0 1.2mm">如果把這個專案比喻成一家軟體開發公司，爸爸就像一位要求嚴格、非常注重細節的客戶，有時連他自己也無法清楚描述想要的功能；AI 則是我任勞任怨的程式設計師。</p>
+    <p style="margin:0">我必須在兩者之間反覆溝通，把模糊的需求整理成明確的規格，再交由 AI 協助實作。這段經歷讓我發現，<strong style="color:#1f3b4d">下 Prompt 的關鍵不在於指令寫得多長，而在於自己有沒有先把問題想清楚。</strong>最後的判斷、測試與驗收，仍然是我的責任。</p>
+  </div>
 
   <!-- 下半部：最後的省思（三欄） -->
-  <div style="font-size:11.2pt;font-weight:700;color:#1f3b4d;margin-bottom:2.2mm">最後的省思</div>
+  <div style="font-size:13pt;font-weight:700;color:#1f3b4d;margin-bottom:2mm">最後的省思</div>
   <div style="flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6.5mm;min-height:0;align-items:start">
     <div>
-      <div style="font-size:11.4pt;font-weight:700;color:#1f3b4d;border-bottom:1.2pt solid #43695a;padding-bottom:1.2mm;margin-bottom:2mm">先理解問題，再尋找解法</div>
-      <p style="font-size:10.1pt;line-height:1.65;margin:0;color:#2c3942;text-wrap:pretty">以前遇到問題，我總是急著想如何用程式解決。但透過與爸爸的討論，以及同學實際使用系統的回饋，我慢慢學會先站在使用者的角度思考。很多問題的解決方式，不一定是更複雜的技術，而是更深入地理解真正的需求。</p>
+      <div style="font-size:13pt;font-weight:700;color:#1f3b4d;border-bottom:1.4pt solid #43695a;padding-bottom:1.2mm;margin-bottom:2mm">先理解問題，再尋找解法</div>
+      <p style="font-size:11.8pt;line-height:1.58;margin:0;color:#2c3942;text-wrap:pretty">以前遇到問題，我總是急著想如何用程式解決。但經過與爸爸反覆討論，以及學生實際使用系統後的回饋，我慢慢學會先站在使用者的角度思考。有時候花更多時間了解問題，反而比急著寫程式更重要。</p>
     </div>
 
     <div>
-      <div style="font-size:11.4pt;font-weight:700;color:#1f3b4d;border-bottom:1.2pt solid #43695a;padding-bottom:1.2mm;margin-bottom:2mm">不怕失敗，也不怕重新開始</div>
-      <p style="font-size:10.1pt;line-height:1.65;margin:0;color:#2c3942;text-wrap:pretty">開發過程中，曾經好不容易完成一套架構，卻發現還是無法解決問題，只能拆掉重來。雖然花了很多時間，但每一次失敗也讓我重新思考原本的做法。我逐漸發現，生活中的觀察、不同領域的知識，都可能成為解決問題的靈感。</p>
+      <div style="font-size:13pt;font-weight:700;color:#1f3b4d;border-bottom:1.4pt solid #43695a;padding-bottom:1.2mm;margin-bottom:2mm">不怕失敗，也不怕重新開始</div>
+      <p style="font-size:11.8pt;line-height:1.58;margin:0;color:#2c3942;text-wrap:pretty">開發過程中，好不容易完成的架構，有時卻必須拆掉重來。雖然會感到挫折，也花了很多時間，但每一次失敗都讓我重新檢視自己的想法。我也逐漸發現，生活中的觀察與不同領域的知識，都可能成為解決問題的靈感。</p>
     </div>
 
     <div>
-      <div style="font-size:11.4pt;font-weight:700;color:#1f3b4d;border-bottom:1.2pt solid #43695a;padding-bottom:1.2mm;margin-bottom:2mm">把一個想法，耐心做到真正能幫上忙</div>
-      <p style="font-size:10.1pt;line-height:1.65;margin:0;color:#2c3942;text-wrap:pretty">從最初的構想，到系統上線後一次次的修改，我發現自己喜歡的不只是寫程式，而是發現問題、思考方法，再一步一步將想法實現的過程。</p>
+      <div style="font-size:13pt;font-weight:700;color:#1f3b4d;border-bottom:1.4pt solid #43695a;padding-bottom:1.2mm;margin-bottom:2mm">一步一步把想法實現</div>
+      <p style="font-size:11.8pt;line-height:1.58;margin:0;color:#2c3942;text-wrap:pretty">看到自己開發的系統真的被學生使用，讓我覺得之前投入的時間很值得。即使上線後還有許多問題需要修改，我也願意繼續處理。這讓我發現，自己喜歡的不只是寫程式，而是發現問題、思考方法，再一步一步把想法實現的過程。</p>
     </div>
   </div>
 
-  <!-- 整份作品集的最後一段話 -->
-  <div style="margin-top:auto;padding-top:3mm">
-    <div style="background:#f3f7f5;border-left:3pt solid #43695a;border-radius:1.2mm;padding:2.6mm 5mm;font-size:11pt;line-height:1.6;color:#1f3b4d;font-weight:500;text-align:center">未來進入大學後，我希望接觸更多不同領域的知識，繼續探索教育、資訊與科技之間的可能性，培養自己解決更複雜問題的能力。</div>
-    <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:2.2mm"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 15</span></div>
+  <!-- 整份作品集的最後一段話（對未來大學學習的期待） -->
+  <div style="margin-top:auto;padding-top:2mm">
+    <div style="background:#f3f7f5;border-left:3pt solid #43695a;border-radius:1.2mm;padding:2mm 4mm;font-size:11.6pt;line-height:1.55;color:#1f3b4d;font-weight:700;text-align:center">未來進入大學後，我希望有機會接觸更多不同領域的知識。<br>就像西堤套餐帶給我的設計靈感一樣，我相信不同領域的學習，能讓我看見更多解決問題的可能性。</div>
+    <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:1.5mm"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 15</span></div>
   </div>
 </section>
 
-<section class="page" data-screen-label="封底" style="padding:10mm 15mm 7.5mm;display:flex;flex-direction:column;background:#ffffff;color:#1f3b4d">
-  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:1.8mm"><span style="font-weight:700;color:#43695a">葉陽甫｜個人專題作品集</span><span style="color:var(--color-neutral-800)">外部肯定與個人貢獻佐證</span></div>
-  <h1 style="font-size:23pt;line-height:1.22;font-weight:700;color:#1f3b4d;margin:0 0 3.5mm;padding-bottom:2.2mm;border-bottom:1pt solid #d8e1e6">競賽肯定與個人貢獻佐證</h1>
+<section class="page" data-screen-label="封底" style="padding:8.8mm 14mm 6.2mm;display:flex;flex-direction:column;background:#ffffff;color:#1f3b4d">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:10pt;margin-bottom:1.4mm"><span style="font-weight:700;color:#43695a">葉陽甫｜個人專題作品集</span><span style="color:var(--color-neutral-800)">外部肯定與個人貢獻佐證</span></div>
+  <h1 style="font-size:23pt;line-height:1.18;font-weight:700;color:#1f3b4d;margin:0 0 2.6mm;padding-bottom:1.8mm;border-bottom:1pt solid #d8e1e6">競賽肯定與個人貢獻佐證</h1>
 
-  <div style="flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:8.5mm;min-height:0;align-items:stretch">
+  <div style="flex:1;display:grid;grid-template-columns:minmax(0,0.96fr) minmax(0,1.12fr);gap:7.5mm;min-height:0;align-items:stretch">
     <!-- 左側：競賽成果與評審講評 -->
-    <div style="display:flex;flex-direction:column;justify-content:space-between;min-height:0;padding-right:1mm">
-      <div style="font-size:11.2pt;font-weight:700;color:#1f3b4d;margin-bottom:2.2mm">競賽成果</div>
+    <div style="display:flex;flex-direction:column;justify-content:space-between;min-height:0;padding-right:0.5mm">
+      <div style="font-size:11.2pt;font-weight:700;color:#1f3b4d;margin-bottom:1.8mm">競賽成果</div>
 
-      <div style="display:flex;flex-direction:column;gap:4mm;flex:1;justify-content:space-between">
+      <div style="display:flex;flex-direction:column;gap:3.2mm;flex:1;justify-content:space-between">
         <!-- 獎項 1：神通扶輪盃 -->
-        <div style="display:grid;grid-template-columns:66mm minmax(0,1fr);gap:4.5mm;align-items:center;padding-bottom:3.5mm;border-bottom:0.7pt solid #e2e8ec">
-          <div style="height:43mm;border:0.8pt solid #cfd8dd;border-radius:1.4mm;overflow:hidden;background:#f8fafb">
+        <div style="display:grid;grid-template-columns:62mm minmax(0,1fr);gap:4mm;align-items:center;padding-bottom:2.8mm;border-bottom:0.7pt solid #e2e8ec">
+          <div style="height:40mm;border:0.8pt solid #cfd8dd;border-radius:1.4mm;overflow:hidden;background:#f8fafb">
             <img src="images/p16_award_rotary.jpg" alt="2026 神通 AI 數位學院扶輪盃第一名頒獎照片" style="width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block">
           </div>
-          <div style="display:flex;flex-direction:column;gap:1.2mm">
-            <div style="font-size:11pt;font-weight:700;color:#1f3b4d;line-height:1.35">2026 神通 AI 數位學院扶輪盃</div>
-            <div style="font-size:14pt;font-weight:700;color:#1f3b4d;line-height:1.3">全國高中 AI 應用競賽<br><span style="color:#43695a">第一名</span></div>
-            <div style="font-size:9.6pt;color:#5b6972;margin-top:0.8mm">2026.02.02</div>
+          <div style="display:flex;flex-direction:column;gap:1mm">
+            <div style="font-size:11pt;font-weight:700;color:#1f3b4d;line-height:1.32">2026 神通 AI 數位學院扶輪盃</div>
+            <div style="font-size:13.8pt;font-weight:700;color:#1f3b4d;line-height:1.28">全國高中 AI 應用競賽<br><span style="color:#43695a">第一名</span></div>
+            <div style="font-size:9.6pt;color:#5b6972;margin-top:0.6mm">2026.02.02</div>
           </div>
         </div>
 
         <!-- 獎項 2：第 23 屆育秀盃創意獎 -->
-        <div style="display:grid;grid-template-columns:66mm minmax(0,1fr);gap:4.5mm;align-items:center">
-          <div style="height:43mm;border:0.8pt solid #cfd8dd;border-radius:1.4mm;overflow:hidden;background:#f8fafb">
+        <div style="display:grid;grid-template-columns:62mm minmax(0,1fr);gap:4mm;align-items:center">
+          <div style="height:40mm;border:0.8pt solid #cfd8dd;border-radius:1.4mm;overflow:hidden;background:#f8fafb">
             <img src="images/p16_award_yuxiu.jpg" alt="第 23 屆育秀盃創意獎高中職 AI 應用類金獎頒獎照片" style="width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block">
           </div>
-          <div style="display:flex;flex-direction:column;gap:1mm">
-            <div style="font-size:11pt;font-weight:700;color:#1f3b4d;line-height:1.35">第 23 屆育秀盃創意獎</div>
+          <div style="display:flex;flex-direction:column;gap:0.8mm">
+            <div style="font-size:11pt;font-weight:700;color:#1f3b4d;line-height:1.32">第 23 屆育秀盃創意獎</div>
             <div style="font-size:10.5pt;color:#4f5d66">高中職 AI 應用類</div>
-            <div style="font-size:15pt;font-weight:700;color:#43695a;line-height:1.2">金獎</div>
+            <div style="font-size:15pt;font-weight:700;color:#43695a;line-height:1.18">金獎</div>
             <div style="font-size:10.2pt;font-weight:700;color:#1f3b4d">獎金 10 萬元</div>
-            <div style="font-size:9.6pt;color:#5b6972;margin-top:0.4mm">2026.04.24</div>
+            <div style="font-size:9.6pt;color:#5b6972;margin-top:0.3mm">2026.04.24</div>
           </div>
         </div>
 
-        <!-- 評審講評摘要 -->
-        <div style="background:#f3f7f5;border-left:3pt solid #43695a;border-radius:1.2mm;padding:3mm 4mm;margin-top:1mm">
-          <div style="font-size:10.2pt;font-weight:700;color:#1f3b4d;margin-bottom:1.2mm">評審講評摘要</div>
-          <p style="font-size:9.8pt;line-height:1.58;color:#2c3942;margin:0 0 1.8mm;text-wrap:pretty">「學生能在短時間內把想法轉成可展示的專題，關鍵不只是技術，更在於<strong>團隊分工、溝通與反覆修正的韌性</strong>；『<strong>將創意實踐</strong>』是跨足任何領域的核心競爭力。」</p>
-          <div style="font-size:8.2pt;line-height:1.42;color:#5b6972">※ 以上為高中職 AI 應用類整體講評（蔡孟學總經理），非針對單一個人推薦。<br>資料來源：聯華神通集團《GLOBALinks》ISSUE.125，P.38。</div>
+        <!-- 評審講評摘要（移除外層引號，放大正文至 11pt） -->
+        <div style="background:#f3f7f5;border-left:3pt solid #43695a;border-radius:1.2mm;padding:2.8mm 3.8mm;margin-top:0.6mm">
+          <div style="font-size:11pt;font-weight:700;color:#1f3b4d;margin-bottom:1.2mm">評審講評摘要</div>
+          <p style="font-size:11pt;line-height:1.58;color:#2c3942;margin:0 0 1.8mm;text-wrap:pretty">學生能在短時間內把想法轉成可展示的專題，關鍵不只是技術，更在於<strong>團隊分工、溝通與反覆修正的韌性</strong>；「<strong>將創意實踐</strong>」是跨足任何領域的核心競爭力。</p>
+          <div style="font-size:8.4pt;line-height:1.45;color:#5b6972">※ 以上為高中職 AI 應用類整體講評（蔡孟學總經理），非針對單一個人推薦。<br>資料來源：聯華神通集團《GLOBALinks》ISSUE.125，P.38。</div>
         </div>
       </div>
     </div>
 
     <!-- 右側：指導老師親簽個人貢獻證明 ＋ QR Code -->
-    <div style="display:flex;flex-direction:column;min-height:0;border-left:0.8pt solid #dce4e8;padding-left:7.5mm">
-      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.6mm">
+    <div style="display:flex;flex-direction:column;min-height:0;border-left:0.8pt solid #dce4e8;padding-left:6.5mm">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.4mm">
         <span style="font-size:11.2pt;font-weight:700;color:#1f3b4d">指導老師親簽個人貢獻證明</span>
         <span style="font-size:8.8pt;color:#5b6972">國立花蓮高中・趙義雄老師親簽</span>
       </div>
 
-      <!-- 個人貢獻度 70% 重點標註 -->
-      <div style="display:grid;grid-template-columns:28mm minmax(0,1fr);gap:3mm;align-items:center;background:#f3f7f5;border:0.9pt solid #b8cec4;border-left:3pt solid #43695a;border-radius:1.3mm;padding:2mm 3mm;margin-bottom:2.2mm">
-        <div style="text-align:center;border-right:0.7pt solid #cfe0d8;padding-right:2.5mm">
-          <div style="font-size:7.8pt;font-weight:700;color:#43695a;letter-spacing:0.04em">個人貢獻度</div>
-          <div style="font-size:19pt;font-weight:700;color:#1f3b4d;line-height:1.08;margin-top:0.4mm">70%</div>
+      <!-- 競賽專案個人貢獻度 70% 重點標註 -->
+      <div style="display:grid;grid-template-columns:31mm minmax(0,1fr);gap:2.8mm;align-items:center;background:#f3f7f5;border:0.9pt solid #b8cec4;border-left:3pt solid #43695a;border-radius:1.3mm;padding:2mm 2.8mm;margin-bottom:1.8mm">
+        <div style="text-align:center;border-right:0.7pt solid #cfe0d8;padding-right:2.2mm">
+          <div style="font-size:7.6pt;font-weight:700;color:#43695a;line-height:1.25">競賽專案<br>個人貢獻度</div>
+          <div style="font-size:19pt;font-weight:700;color:#1f3b4d;line-height:1.05;margin-top:0.5mm">70%</div>
         </div>
-        <div style="font-size:8.6pt;line-height:1.45;color:#27343d;text-wrap:pretty">
+        <div style="font-size:10.3pt;line-height:1.48;color:#27343d;text-wrap:pretty">
           <strong style="color:#1f3b4d">專案主要負責人（主要開發者／企劃書主筆／決賽技術答辯人）</strong><br>
-          主導系統架構、教材匯入、程式出題、AI 輔助與課堂試用等核心開發；其餘兩位協同成員各占 15%（負責外部資料集整理與 RAG 問答模組）。
+          依指導老師親簽證明所載，於競賽專案中主導系統架構、教材匯入、程式出題、AI 輔助與課堂試用等核心開發；其餘兩位協同成員各占 15%（負責外部資料集整理與 RAG 問答模組）。
         </div>
       </div>
 
-      <!-- 親簽證明文件（最大可讀空間） -->
-      <div style="flex:1;min-height:0;border:1pt solid #cfd8dd;border-radius:1.5mm;background:#ffffff;padding:1.4mm;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:2.4mm">
+      <!-- 親簽證明文件（最大可讀空間，完整保留原圖） -->
+      <div style="flex:1;min-height:0;border:1pt solid #cfd8dd;border-radius:1.4mm;background:#ffffff;padding:0.6mm;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:1.8mm">
         <img src="images/yuxiu_contribution_cert.jpg" alt="國立花蓮高中 2026 第 23 屆育秀盃創意獎團隊分工與個人實質貢獻度證明書" style="width:100%;height:100%;object-fit:contain;display:block">
       </div>
 
       <!-- 兩個 QR Code -->
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:4mm;background:#f8fafb;border:0.8pt solid #dce4e8;border-radius:1.4mm;padding:2.2mm 3mm">
-        <div style="display:flex;gap:2.8mm;align-items:center">
-          <div style="width:19mm;height:19mm;flex:none;background:#ffffff;border:0.6pt solid #d8e1e6;padding:0.8mm;border-radius:1mm"><img src="images/qr_system.svg" alt="實機系統 QR Code" style="width:100%;height:100%;display:block"></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:3.5mm;background:#f8fafb;border:0.8pt solid #dce4e8;border-radius:1.4mm;padding:1.6mm 2.8mm">
+        <div style="display:flex;gap:2.5mm;align-items:center">
+          <div style="width:17.5mm;height:17.5mm;flex:none;background:#ffffff;border:0.6pt solid #d8e1e6;padding:0.6mm;border-radius:1mm"><img src="images/qr_system.svg" alt="實機系統 QR Code" style="width:100%;height:100%;display:block"></div>
           <div style="min-width:0">
-            <div style="font-size:9.8pt;font-weight:700;color:#1f3b4d">實機系統</div>
-            <div style="font-size:7.3pt;color:#5b6972;margin-top:0.6mm;line-height:1.38">mathb.math-adaptive.org<br>/review-demo</div>
+            <div style="font-size:9.6pt;font-weight:700;color:#1f3b4d">實機系統</div>
+            <div style="font-size:7.3pt;color:#5b6972;margin-top:0.5mm;line-height:1.35">mathb.math-adaptive.org<br>/review-demo</div>
           </div>
         </div>
-        <div style="display:flex;gap:2.8mm;align-items:center;border-left:0.7pt solid #e2e8ec;padding-left:3.5mm">
-          <div style="width:19mm;height:19mm;flex:none;background:#ffffff;border:0.6pt solid #d8e1e6;padding:0.8mm;border-radius:1mm"><img src="images/qr_github.svg" alt="GitHub 專案 QR Code" style="width:100%;height:100%;display:block"></div>
+        <div style="display:flex;gap:2.5mm;align-items:center;border-left:0.7pt solid #e2e8ec;padding-left:3mm">
+          <div style="width:17.5mm;height:17.5mm;flex:none;background:#ffffff;border:0.6pt solid #d8e1e6;padding:0.6mm;border-radius:1mm"><img src="images/qr_github.svg" alt="GitHub 專案 QR Code" style="width:100%;height:100%;display:block"></div>
           <div style="min-width:0">
-            <div style="font-size:9.8pt;font-weight:700;color:#1f3b4d">GitHub 專案</div>
-            <div style="font-size:7.3pt;color:#5b6972;margin-top:0.6mm;line-height:1.38">github.com/yyfsunnyboy/<br>Mathproject_tvet_mathB</div>
+            <div style="font-size:9.6pt;font-weight:700;color:#1f3b4d">GitHub 專案</div>
+            <div style="font-size:7.3pt;color:#5b6972;margin-top:0.5mm;line-height:1.35">github.com/yyfsunnyboy/<br>Mathproject_tvet_mathB</div>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:2.2mm;margin-top:2mm;border-top:0.6pt solid #e2e8ec"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 16</span></div>
+  <div style="display:flex;justify-content:space-between;font-size:9.5pt;color:var(--color-neutral-800);padding-top:1.6mm;margin-top:1.4mm;border-top:0.6pt solid #e2e8ec"><span>自適應輔助學習系統｜個人專題作品集</span><span style="font-weight:700;color:var(--color-text)">P. 16</span></div>
 </section>
 
 </doc-page>
